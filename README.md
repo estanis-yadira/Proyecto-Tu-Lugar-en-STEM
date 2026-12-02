@@ -8,8 +8,8 @@ Plataforma para que más chicas descubran carreras STEM: carreras, historias de 
 
 ## Cómo ejecutarlo
 
-1. Abre una terminal en la carpeta del proyecto (donde está `package.json`).
-2. Instala las dependencias (solo la primera vez):
+1. Se debe abrir una terminal en la carpeta del proyecto (donde está `package.json`).
+2. Instalar las dependencias (solo la primera vez):
 
    ```bash
    npm install
@@ -36,13 +36,7 @@ Mientras desarrollas, `npm run dev` reinicia el servidor automáticamente cuando
 La primera vez que se inicia el servidor se crea una cuenta inicial:
 
 - Correo: `admin@tulugarenstem.org`
-- Contraseña: `CambiaEstaClave2026`
-
-Cámbiala (o crea otras cuentas) con:
-
-```bash
-npm run crear-admin -- tucorreo@ejemplo.com "TuNuevaClave" "Tu nombre"
-```
+- Contraseña: ``
 
 Las cuentas se guardan en `servidor/usuarios.json` con la contraseña cifrada. También puedes definir la cuenta inicial con las variables de entorno `ADMIN_CORREO` y `ADMIN_CLAVE` antes del primer inicio.
 
@@ -83,7 +77,3 @@ Cada sección usa una sola plantilla que se llena según el ID de la dirección:
 | `DELETE` | `/api/:coleccion/:id` | Elimina un registro (requiere sesión). |
 | `POST` | `/api/imagenes` | Sube una imagen SVG, PNG, JPG o WEBP de hasta 3 MB (requiere sesión). |
 | `POST` / `GET` / `DELETE` | `/api/sesion` | Inicia, consulta y cierra la sesión. |
-
-## Publicar en internet
-
-Como ahora el proyecto tiene un servidor Node.js, **GitHub Pages ya no sirve para publicarlo** (solo muestra archivos estáticos, sin la API ni el panel). Usa un servicio que ejecute Node.js, como Render o Railway, con el comando de inicio `npm start`. Si el servicio borra los archivos al reiniciar, configura un disco persistente para la carpeta `data/` e `imagenes/subidas/`.
