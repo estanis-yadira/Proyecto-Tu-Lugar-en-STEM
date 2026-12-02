@@ -1,0 +1,545 @@
+{
+  "carreras": [
+    {
+      "id": "ingenieria-software",
+      "nombre": "Ingeniería de Software",
+      "area": "Tecnología",
+      "descripcion": "Diseña, desarrolla y mejora aplicaciones y sistemas digitales.",
+      "imagen": "imagenes/tarjetas/chica-software.svg",
+      "altImagen": "Joven programando",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Convierte ideas en soluciones digitales. Aprende cómo se diseñan, construyen y mantienen las aplicaciones que usamos todos los días.",
+        "queEs": "Es la disciplina que aplica principios de ingeniería para analizar necesidades, diseñar, desarrollar, probar y mantener programas y sistemas. Combina lógica, creatividad, trabajo en equipo y resolución de problemas.",
+        "banner": "imagenes/banners/ing-software.svg",
+        "imagenQueEs": "imagenes/banners/laptop-codigo.svg",
+        "habilidades": [
+          {
+            "titulo": "Pensamiento lógico",
+            "descripcion": "Dividir problemas grandes en pasos claros y encontrar soluciones.",
+            "icono": "imagenes/icons/matematicas.svg"
+          },
+          {
+            "titulo": "Programación",
+            "descripcion": "Escribir instrucciones para que una computadora realice tareas.",
+            "icono": "imagenes/icons/pc.svg"
+          },
+          {
+            "titulo": "Trabajo en equipo",
+            "descripcion": "Compartir ideas, escuchar necesidades y construir en colaboración.",
+            "icono": "imagenes/icons/comunidades.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Analiza necesidades",
+            "descripcion": "Conversa con usuarios y define qué problema debe resolver el sistema."
+          },
+          {
+            "titulo": "Diseña y programa",
+            "descripcion": "Planifica la solución y escribe código para convertirla en una aplicación."
+          },
+          {
+            "titulo": "Prueba y mejora",
+            "descripcion": "Detecta errores, verifica el funcionamiento y mantiene el software actualizado."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Desarrollo web y móvil",
+            "descripcion": "Crear sitios web, plataformas y aplicaciones para celulares."
+          },
+          {
+            "titulo": "Datos y servicios digitales",
+            "descripcion": "Construir sistemas que almacenan, procesan y muestran información."
+          },
+          {
+            "titulo": "Calidad de software",
+            "descripcion": "Probar aplicaciones para que funcionen de manera confiable."
+          }
+        ]
+      },
+      "actualizado": "2026-12-01T00:49:25.761Z"
+    },
+    {
+      "id": "ciencia-datos",
+      "nombre": "Ciencia de Datos",
+      "area": "Tecnología",
+      "descripcion": "Analiza información para encontrar patrones y apoyar decisiones.",
+      "imagen": "imagenes/tarjetas/chica-ciencia.svg",
+      "altImagen": "Joven trabajando con datos",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Descubre historias escondidas en los números y usa los datos para responder preguntas que importan.",
+        "queEs": "Es una carrera que combina estadística, programación y conocimiento del tema que se estudia para recoger, limpiar, analizar y visualizar grandes cantidades de datos. Con esos análisis se encuentran patrones, se hacen predicciones y se ayuda a tomar mejores decisiones en salud, educación, negocios o ciencia.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Estadística",
+            "descripcion": "Entender promedios, tendencias y probabilidades para interpretar resultados.",
+            "icono": "imagenes/icons/matematicas.svg"
+          },
+          {
+            "titulo": "Programación",
+            "descripcion": "Usar lenguajes como Python o R para procesar y analizar datos.",
+            "icono": "imagenes/icons/pc.svg"
+          },
+          {
+            "titulo": "Curiosidad",
+            "descripcion": "Hacer buenas preguntas y buscar evidencia antes de sacar conclusiones.",
+            "icono": "imagenes/icons/lupa.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Reúne y limpia datos",
+            "descripcion": "Junta información de distintas fuentes y corrige errores o datos incompletos."
+          },
+          {
+            "titulo": "Analiza y predice",
+            "descripcion": "Aplica modelos estadísticos y de aprendizaje automático para encontrar patrones."
+          },
+          {
+            "titulo": "Comunica hallazgos",
+            "descripcion": "Crea gráficos y reportes claros para que otras personas puedan decidir."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Salud",
+            "descripcion": "Analizar información médica para prevenir enfermedades y mejorar tratamientos."
+          },
+          {
+            "titulo": "Empresas y finanzas",
+            "descripcion": "Entender a los clientes, detectar fraudes y planificar ventas."
+          },
+          {
+            "titulo": "Sector público",
+            "descripcion": "Usar datos para diseñar mejores políticas en educación, transporte o ambiente."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingenieria-ambiental",
+      "nombre": "Ingeniería Ambiental",
+      "area": "Ingeniería",
+      "descripcion": "Desarrolla soluciones para proteger el ambiente y gestionar recursos.",
+      "imagen": "imagenes/tarjetas/chica-ambiental.svg",
+      "altImagen": "Joven en un entorno natural",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Cuida el planeta con ciencia y tecnología: diseña soluciones para el agua, el aire, el suelo y los residuos.",
+        "queEs": "Es la carrera que aplica conocimientos de química, biología e ingeniería para prevenir y reducir la contaminación, tratar el agua y los residuos, y usar los recursos naturales de forma responsable. Busca que el desarrollo de las ciudades y las industrias sea compatible con el cuidado del ambiente.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Pensamiento científico",
+            "descripcion": "Observar, medir y analizar lo que ocurre en la naturaleza.",
+            "icono": "imagenes/icons/planta.svg"
+          },
+          {
+            "titulo": "Resolución de problemas",
+            "descripcion": "Proponer soluciones técnicas para reducir impactos ambientales.",
+            "icono": "imagenes/icons/cuaderno.svg"
+          },
+          {
+            "titulo": "Trabajo con comunidades",
+            "descripcion": "Escuchar a las personas afectadas y construir soluciones con ellas.",
+            "icono": "imagenes/icons/comunidades.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Mide la contaminación",
+            "descripcion": "Toma muestras de agua, aire o suelo y analiza su calidad."
+          },
+          {
+            "titulo": "Diseña soluciones",
+            "descripcion": "Crea sistemas de tratamiento de agua, manejo de residuos o energía limpia."
+          },
+          {
+            "titulo": "Evalúa proyectos",
+            "descripcion": "Estudia el impacto ambiental de obras e industrias y propone cómo reducirlo."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Gestión de recursos",
+            "descripcion": "Cuidar el agua, los bosques y la energía en empresas y municipios."
+          },
+          {
+            "titulo": "Consultoras ambientales",
+            "descripcion": "Elaborar estudios de impacto y planes de manejo ambiental."
+          },
+          {
+            "titulo": "Investigación y ONG",
+            "descripcion": "Desarrollar proyectos de conservación y adaptación al cambio climático."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingenieria-electronica",
+      "nombre": "Ingeniería Electrónica",
+      "area": "Ingeniería",
+      "descripcion": "Trabaja con circuitos, dispositivos, automatización y sistemas electrónicos.",
+      "imagen": "imagenes/tarjetas/chica-electronica.svg",
+      "altImagen": "Joven trabajando en electrónica",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Da vida a los dispositivos que nos rodean: desde un celular hasta un robot o un equipo médico.",
+        "queEs": "Es la carrera que estudia cómo controlar la electricidad para procesar información y hacer funcionar dispositivos. Quien la estudia diseña circuitos, sensores, sistemas de comunicación y equipos automatizados que hoy están presentes en hogares, hospitales, fábricas y telecomunicaciones.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Matemáticas y física",
+            "descripcion": "Entender cómo se comportan la corriente, las señales y los circuitos.",
+            "icono": "imagenes/icons/matematicas.svg"
+          },
+          {
+            "titulo": "Diseño de circuitos",
+            "descripcion": "Crear y probar circuitos que cumplan una función específica.",
+            "icono": "imagenes/icons/celular.svg"
+          },
+          {
+            "titulo": "Programación de dispositivos",
+            "descripcion": "Escribir el código que controla sensores, motores y microcontroladores.",
+            "icono": "imagenes/icons/pc.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Diseña equipos",
+            "descripcion": "Crea circuitos y prototipos de dispositivos electrónicos."
+          },
+          {
+            "titulo": "Automatiza procesos",
+            "descripcion": "Desarrolla sistemas que funcionan solos, como líneas de producción o robots."
+          },
+          {
+            "titulo": "Mantiene sistemas",
+            "descripcion": "Revisa y repara equipos de comunicación, control o instrumentación."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Telecomunicaciones",
+            "descripcion": "Trabajar con redes celulares, antenas y comunicación satelital."
+          },
+          {
+            "titulo": "Industria y robótica",
+            "descripcion": "Automatizar fábricas, minas y procesos productivos."
+          },
+          {
+            "titulo": "Equipos médicos",
+            "descripcion": "Desarrollar y mantener tecnología para diagnóstico y tratamiento."
+          }
+        ]
+      }
+    },
+    {
+      "id": "matematicas-aplicadas",
+      "nombre": "Matemáticas Aplicadas",
+      "area": "Matemáticas",
+      "descripcion": "Aplica modelos matemáticos para estudiar y resolver problemas reales.",
+      "imagen": "imagenes/tarjetas/chica-mates.svg",
+      "altImagen": "Joven resolviendo ejercicios",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Usa el lenguaje de las matemáticas para entender y resolver problemas del mundo real.",
+        "queEs": "Es una carrera que utiliza herramientas matemáticas, como ecuaciones, estadística y simulaciones por computadora, para representar situaciones reales mediante modelos. Esos modelos ayudan a predecir el clima, optimizar rutas de transporte, analizar riesgos financieros o estudiar cómo se propaga una enfermedad.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Razonamiento lógico",
+            "descripcion": "Construir argumentos ordenados y comprobar cada paso.",
+            "icono": "imagenes/icons/matematicas.svg"
+          },
+          {
+            "titulo": "Modelado",
+            "descripcion": "Traducir un problema real en ecuaciones que se puedan resolver.",
+            "icono": "imagenes/icons/cuaderno.svg"
+          },
+          {
+            "titulo": "Computación",
+            "descripcion": "Programar simulaciones y cálculos que serían imposibles a mano.",
+            "icono": "imagenes/icons/pc.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Crea modelos",
+            "descripcion": "Representa con ecuaciones cómo funciona un fenómeno o un sistema."
+          },
+          {
+            "titulo": "Optimiza recursos",
+            "descripcion": "Encuentra la mejor forma de usar tiempo, dinero o materiales."
+          },
+          {
+            "titulo": "Analiza riesgos",
+            "descripcion": "Estima probabilidades para anticipar problemas y tomar decisiones."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Finanzas y seguros",
+            "descripcion": "Evaluar inversiones y calcular riesgos."
+          },
+          {
+            "titulo": "Investigación científica",
+            "descripcion": "Colaborar en estudios de clima, física, biología o ingeniería."
+          },
+          {
+            "titulo": "Tecnología y datos",
+            "descripcion": "Desarrollar algoritmos y análisis para empresas tecnológicas."
+          }
+        ]
+      }
+    },
+    {
+      "id": "biotecnologia",
+      "nombre": "Biotecnología",
+      "area": "Ciencia",
+      "descripcion": "Combina biología y tecnología para desarrollar soluciones innovadoras.",
+      "imagen": "imagenes/tarjetas/chica-biotec.svg",
+      "altImagen": "Joven en un laboratorio",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Usa células, microorganismos y genes para crear soluciones en salud, alimentación y ambiente.",
+        "queEs": "Es la carrera que aprovecha organismos vivos o sus componentes, como las células, las enzimas o el ADN, para crear productos y procesos útiles. Gracias a ella se desarrollan vacunas, medicamentos, cultivos más resistentes, alimentos fermentados y formas de limpiar ambientes contaminados.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Trabajo de laboratorio",
+            "descripcion": "Realizar experimentos con precisión y seguridad.",
+            "icono": "imagenes/icons/planta.svg"
+          },
+          {
+            "titulo": "Análisis de resultados",
+            "descripcion": "Interpretar datos experimentales y sacar conclusiones.",
+            "icono": "imagenes/icons/lupa.svg"
+          },
+          {
+            "titulo": "Ética científica",
+            "descripcion": "Reflexionar sobre el impacto de la ciencia en las personas y el ambiente.",
+            "icono": "imagenes/icons/comunidades.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Investiga",
+            "descripcion": "Estudia cómo funcionan las células y los genes para aprovecharlos."
+          },
+          {
+            "titulo": "Desarrolla productos",
+            "descripcion": "Crea medicamentos, vacunas, alimentos o biofertilizantes."
+          },
+          {
+            "titulo": "Controla la calidad",
+            "descripcion": "Verifica que los procesos biológicos sean seguros y eficientes."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Salud y farmacéutica",
+            "descripcion": "Producir vacunas, diagnósticos y tratamientos."
+          },
+          {
+            "titulo": "Agricultura y alimentos",
+            "descripcion": "Mejorar cultivos y procesos de producción de alimentos."
+          },
+          {
+            "titulo": "Ambiente",
+            "descripcion": "Usar microorganismos para tratar residuos y recuperar suelos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingenieria-redes",
+      "nombre": "Ingeniería de Redes",
+      "area": "Tecnología",
+      "descripcion": "Diseña y administra redes para conectar dispositivos y servicios.",
+      "imagen": "imagenes/tarjetas/chica-electronica.svg",
+      "altImagen": "Joven trabajando con tecnología",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Mantén al mundo conectado: diseña las redes por las que viajan nuestros mensajes, videos y datos.",
+        "queEs": "Es la carrera que se encarga de planificar, instalar, proteger y mantener las redes que conectan computadoras, celulares, servidores y otros dispositivos. Gracias a estas redes funcionan Internet, las videollamadas, los pagos digitales y los servicios en la nube.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Conocimiento técnico",
+            "descripcion": "Entender cómo viaja la información entre dispositivos.",
+            "icono": "imagenes/icons/pc.svg"
+          },
+          {
+            "titulo": "Ciberseguridad",
+            "descripcion": "Proteger las redes frente a accesos no autorizados y ataques.",
+            "icono": "imagenes/icons/lupa.svg"
+          },
+          {
+            "titulo": "Resolución de fallas",
+            "descripcion": "Encontrar rápidamente por qué algo dejó de funcionar.",
+            "icono": "imagenes/icons/cuaderno.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Diseña redes",
+            "descripcion": "Planifica cómo se conectarán los equipos de una organización."
+          },
+          {
+            "titulo": "Configura y protege",
+            "descripcion": "Instala routers, servidores y medidas de seguridad."
+          },
+          {
+            "titulo": "Monitorea",
+            "descripcion": "Supervisa que la red funcione bien y la mejora cuando crece."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Proveedores de Internet",
+            "descripcion": "Construir y mantener la infraestructura de conexión."
+          },
+          {
+            "titulo": "Ciberseguridad",
+            "descripcion": "Proteger la información de bancos, empresas y gobiernos."
+          },
+          {
+            "titulo": "Servicios en la nube",
+            "descripcion": "Administrar centros de datos y plataformas digitales."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ciencias-biologicas",
+      "nombre": "Ciencias Biológicas",
+      "area": "Ciencia",
+      "descripcion": "Estudia los seres vivos, sus procesos y su relación con el entorno.",
+      "imagen": "imagenes/tarjetas/chica-ciencia.svg",
+      "altImagen": "Joven científica",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Explora la vida en todas sus formas, desde una célula hasta los ecosistemas más diversos.",
+        "queEs": "Es la carrera que estudia a los seres vivos: cómo están formados, cómo funcionan, cómo evolucionan y cómo se relacionan con su entorno. Quienes la estudian investigan en campo y en laboratorio para conservar la biodiversidad, comprender enfermedades y proponer soluciones a problemas ambientales.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Observación",
+            "descripcion": "Registrar con detalle lo que ocurre en la naturaleza y en el laboratorio.",
+            "icono": "imagenes/icons/lupa.svg"
+          },
+          {
+            "titulo": "Método científico",
+            "descripcion": "Plantear preguntas, formular hipótesis y comprobarlas con experimentos.",
+            "icono": "imagenes/icons/planta.svg"
+          },
+          {
+            "titulo": "Comunicación",
+            "descripcion": "Explicar descubrimientos de forma clara a distintos públicos.",
+            "icono": "imagenes/icons/comunidades.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Investiga en campo",
+            "descripcion": "Estudia plantas, animales y ecosistemas en su entorno natural."
+          },
+          {
+            "titulo": "Trabaja en laboratorio",
+            "descripcion": "Analiza células, microorganismos y material genético."
+          },
+          {
+            "titulo": "Conserva la biodiversidad",
+            "descripcion": "Propone planes para proteger especies y ecosistemas."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Investigación",
+            "descripcion": "Trabajar en universidades, museos e institutos científicos."
+          },
+          {
+            "titulo": "Conservación",
+            "descripcion": "Participar en áreas naturales protegidas y proyectos ambientales."
+          },
+          {
+            "titulo": "Salud y laboratorios",
+            "descripcion": "Apoyar diagnósticos y estudios biomédicos."
+          }
+        ]
+      }
+    },
+    {
+      "id": "ingenieria-industrial",
+      "nombre": "Ingeniería Industrial",
+      "area": "Ingeniería",
+      "descripcion": "Mejora procesos, recursos y sistemas para hacerlos más eficientes.",
+      "imagen": "imagenes/tarjetas/chica-software.svg",
+      "altImagen": "Joven trabajando en un proyecto",
+      "estado": "publicada",
+      "detalle": {
+        "resumen": "Haz que las cosas funcionen mejor: organiza personas, recursos y procesos para lograr más con menos.",
+        "queEs": "Es la carrera que analiza cómo se producen bienes y servicios para hacerlos más eficientes, seguros y sostenibles. Combina ingeniería, gestión y análisis de datos para mejorar desde una línea de producción hasta la atención en un hospital o la distribución de productos.",
+        "banner": "",
+        "imagenQueEs": "",
+        "habilidades": [
+          {
+            "titulo": "Análisis de procesos",
+            "descripcion": "Identificar pasos innecesarios y oportunidades de mejora.",
+            "icono": "imagenes/icons/cuaderno.svg"
+          },
+          {
+            "titulo": "Gestión",
+            "descripcion": "Planificar recursos, tiempos y equipos de trabajo.",
+            "icono": "imagenes/icons/empresas.svg"
+          },
+          {
+            "titulo": "Trabajo en equipo",
+            "descripcion": "Coordinar con distintas áreas para lograr un objetivo común.",
+            "icono": "imagenes/icons/comunidades.svg"
+          }
+        ],
+        "queHace": [
+          {
+            "titulo": "Mejora procesos",
+            "descripcion": "Estudia cómo se realiza un trabajo y propone formas más eficientes."
+          },
+          {
+            "titulo": "Planifica la producción",
+            "descripcion": "Organiza recursos, inventarios y tiempos de entrega."
+          },
+          {
+            "titulo": "Asegura la calidad",
+            "descripcion": "Define controles para que los productos y servicios cumplan estándares."
+          }
+        ],
+        "campoLaboral": [
+          {
+            "titulo": "Industria y manufactura",
+            "descripcion": "Optimizar plantas de producción."
+          },
+          {
+            "titulo": "Logística",
+            "descripcion": "Gestionar el transporte y la distribución de productos."
+          },
+          {
+            "titulo": "Servicios y consultoría",
+            "descripcion": "Mejorar procesos en bancos, hospitales y empresas."
+          }
+        ]
+      }
+    }
+  ]
+}

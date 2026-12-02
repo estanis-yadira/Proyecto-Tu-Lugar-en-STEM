@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Nueva historia · Administración · Tu Lugar en STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+
+<body data-pagina="formulario" data-coleccion="historias">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <div class="admin">
+        <!-- Barra lateral de navegación del panel -->
+        <aside class="barra-lateral">
+            <a class="barra-marca" href="index.html">
+                <img src="../imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <span>Administración</span>
+            </a>
+
+            <nav class="menu-admin" aria-label="Secciones del panel">
+                <a href="index.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                    Resumen
+                </a>
+                <p class="menu-grupo">Contenido</p>
+                <a href="carreras.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+                    Carreras
+                    <span class="menu-contador" data-contador="carreras"></span>
+                </a>
+                <a href="historias.html" aria-current="page">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                    Historias
+                    <span class="menu-contador" data-contador="historias"></span>
+                </a>
+                <a href="oportunidades.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+                    Oportunidades
+                    <span class="menu-contador" data-contador="oportunidades"></span>
+                </a>
+            </nav>
+
+            <div class="barra-pie">
+                <a class="enlace-sitio" href="../historias.html" target="_blank" rel="noopener">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+                    <span>Ver sitio público</span>
+                </a>
+                <div class="usuaria">
+                    <span class="usuaria-avatar" aria-hidden="true" data-usuaria-iniciales>EE</span>
+                    <div class="usuaria-datos">
+                        <strong data-usuaria-nombre>Equipo editorial</strong>
+                        <span>Administradora</span>
+                    </div>
+                    <button class="boton-salir" type="button" data-cerrar-sesion title="Cerrar sesión" aria-label="Cerrar sesión">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="contenido-admin" id="contenido">
+            <nav aria-label="Ruta de navegación">
+                <ol class="migas">
+                    <li><a href="index.html">Resumen</a></li>
+                    <li><a href="historias.html">Historias</a></li>
+                    <li><span aria-current="page" data-titulo-form>Nueva historia</span></li>
+                </ol>
+            </nav>
+
+            <div class="cabecera-pagina">
+                <div>
+                    <h1 data-titulo-form>Nueva historia</h1>
+                    <p>Presenta a una mujer que inspire a otras a elegir STEM. Los campos con <span
+                            class="obligatorio">*</span> son obligatorios.</p>
+                </div>
+            </div>
+
+            <form class="formulario" data-formulario>
+                <div class="formulario-principal">
+                    <div class="alerta-form" role="alert" tabindex="-1" hidden></div>
+
+                    <!-- 1. Tipo de referente -->
+                    <section class="form-seccion" aria-labelledby="sec-tipo">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-tipo">¿Qué tipo de referente es?</h2>
+                                <p>El formulario se adapta según tu elección.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <fieldset class="campo">
+                                <legend class="solo-lector">Tipo de referente</legend>
+                                <div class="opciones">
+                                    <label class="opcion">
+                                        <input type="radio" name="tipo" id="tipo-historica" value="historica" checked>
+                                        <img src="../imagenes/icons/librp.svg" alt="">
+                                        <span class="opcion-texto"><strong>Histórica</strong><span>Abrió camino en
+                                                el pasado</span></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="tipo" id="tipo-actual" value="actual">
+                                        <img src="../imagenes/icons/comunidades.svg" alt="">
+                                        <span class="opcion-texto"><strong>Referente actual</strong><span>Hoy
+                                                trabaja o investiga en STEM</span></span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                        </div>
+                    </section>
+
+                    <!-- 2. Datos de la referente -->
+                    <section class="form-seccion" aria-labelledby="sec-datos">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-datos">Datos de la referente</h2>
+                                <p>Información que aparece en su tarjeta.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="nombre">Nombre completo <span class="obligatorio">*</span></label>
+                                <input type="text" id="nombre" name="nombre" required placeholder="Ej. Katie Bouman">
+                            </div>
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="area">Área STEM <span class="obligatorio">*</span></label>
+                                    <select id="area" name="area" required aria-describedby="ayuda-area">
+                                        <option value="">Selecciona un área</option>
+                                        <option>Ciencia</option>
+                                        <option>Tecnología</option>
+                                        <option>Ingeniería</option>
+                                        <option>Matemáticas</option>
+                                    </select>
+                                    <span class="ayuda" id="ayuda-area">Se usa para los filtros de la página.</span>
+                                </div>
+                                <div class="campo">
+                                    <label for="especialidad">Especialidad <span class="obligatorio">*</span></label>
+                                    <input type="text" id="especialidad" name="especialidad" required
+                                        placeholder="Ej. Física y Química">
+                                </div>
+                            </div>
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="pais">País <span class="opcional">(opcional)</span></label>
+                                    <input type="text" id="pais" name="pais" placeholder="Ej. Perú">
+                                </div>
+                                <div class="campo solo-historica">
+                                    <label for="epoca">Época <span class="opcional">(opcional)</span></label>
+                                    <input type="text" id="epoca" name="epoca" placeholder="Ej. 1867 – 1934">
+                                </div>
+                            </div>
+
+                            <!-- Solo se muestra si es referente actual -->
+                            <div class="bloque-condicional solo-actual">
+                                <p>Datos para referentes actuales</p>
+                                <div class="campos-grupo">
+                                    <div class="campo">
+                                        <label for="cargo">Cargo o institución actual</label>
+                                        <input type="text" id="cargo" name="cargoActual"
+                                            placeholder="Ej. Investigadora en la Universidad Nacional de Ingeniería">
+                                    </div>
+                                    <div class="campos-fila">
+                                        <div class="campo">
+                                            <label for="perfil">Perfil público <span
+                                                    class="opcional">(opcional)</span></label>
+                                            <input type="url" id="perfil" name="perfil"
+                                                placeholder="https://linkedin.com/in/…">
+                                        </div>
+                                        <div class="campo">
+                                            <label for="consejo">Un consejo para las chicas <span
+                                                    class="opcional">(opcional)</span></label>
+                                            <input type="text" id="consejo" name="consejo"
+                                                placeholder="Ej. No tengas miedo de preguntar.">
+                                        </div>
+                                    </div>
+                                    <label class="interruptor">
+                                        <span class="interruptor-texto">
+                                            <strong>Cuento con su autorización</strong>
+                                            <span>Confirmo que la referente aceptó aparecer en la plataforma.</span>
+                                        </span>
+                                        <input type="checkbox" name="autorizacion">
+                                        <span class="interruptor-pista" aria-hidden="true"></span>
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Tarjeta -->
+                    <section class="form-seccion" aria-labelledby="sec-tarjeta">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-tarjeta">Tarjeta de presentación</h2>
+                                <p>Un resumen corto y su retrato ilustrado.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="resumen">Resumen <span class="obligatorio">*</span></label>
+                                <textarea id="resumen" name="resumen" required maxlength="160" rows="3"
+                                    aria-describedby="ayuda-resumen"
+                                    placeholder="Ej. Formó parte del equipo que obtuvo la primera imagen de un agujero negro."></textarea>
+                                <span class="ayuda" id="ayuda-resumen">Máximo 160 caracteres. Destaca su logro más
+                                    importante.</span>
+                            </div>
+                            <div class="campo">
+                                <span class="etiqueta-campo">Retrato ilustrado</span>
+                                <label class="zona-archivo" for="retrato">
+                                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 20h16"/></svg>
+                                    <strong>Arrastra el retrato o <span>búscalo en tu equipo</span></strong>
+                                    <span class="ayuda">Formato cuadrado, de preferencia SVG con fondo
+                                        circular.</span>
+                                    <input type="file" id="retrato" name="imagen" accept=".svg,.png,.jpg,.webp">
+                                    <span class="archivo-actual" data-archivo-actual hidden></span>
+                                </label>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 4. Su historia -->
+                    <section class="form-seccion" aria-labelledby="sec-historia">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-historia">Su historia</h2>
+                                <p>Contenido de su página, como la de Marie Curie. Puedes completarlo después.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="introduccion">Introducción</label>
+                                <textarea id="introduccion" name="introduccion" rows="3"
+                                    placeholder="¿Quién es y por qué es importante?"></textarea>
+                            </div>
+                            <div class="campo">
+                                <label for="titulo-historia">Título de la sección <span class="opcional">(opcional)</span></label>
+                                <input type="text" id="titulo-historia" name="tituloHistoria" maxlength="100"
+                                    placeholder="Ej. Una vida dedicada a la ciencia">
+                            </div>
+                            <div class="campo">
+                                <label for="historia">Su historia <span class="opcional">(necesaria para publicar)</span></label>
+                                <textarea id="historia" name="historia" rows="5" maxlength="3000"
+                                    placeholder="Cuenta su recorrido: cómo empezó, qué estudió y qué logró."></textarea>
+                            </div>
+                            <div class="campo">
+                                <label for="desafios">Desafíos que enfrentó</label>
+                                <textarea id="desafios" name="desafios" rows="3"
+                                    placeholder="Las barreras que superó ayudan a que otras chicas se sientan identificadas."></textarea>
+                            </div>
+                            <div class="campo">
+                                <span class="etiqueta-campo" id="titulo-aportes">Sus principales aportes</span>
+                                <ul class="lista-campos" aria-labelledby="titulo-aportes">
+                                    <li><span class="numero" aria-hidden="true">•</span>
+                                        <div class="campo"><label class="solo-lector" for="aporte-1">Aporte 1</label><input type="text" id="aporte-1" name="aportes" placeholder="Ej. Descubrió los elementos polonio y radio."></div>
+                                    </li>
+                                    <li><span class="numero" aria-hidden="true">•</span>
+                                        <div class="campo"><label class="solo-lector" for="aporte-2">Aporte 2</label><input type="text" id="aporte-2" name="aportes" placeholder="Escribe otro aporte"></div>
+                                    </li>
+                                </ul>
+                                <button class="boton-agregar" type="button">
+                                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    Agregar aporte
+                                </button>
+                            </div>
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="video">Video de YouTube <span class="opcional">(opcional)</span></label>
+                                    <input type="url" id="video" name="video"
+                                        placeholder="https://www.youtube.com/watch?v=…">
+                                </div>
+                                <div class="campo">
+                                    <label for="creditos">Créditos del video</label>
+                                    <input type="text" id="creditos" name="creditos"
+                                        placeholder="Ej. SuperCurioso en YouTube">
+                                </div>
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Columna lateral: publicación y vista previa -->
+                <aside class="formulario-lateral">
+                    <section class="panel publicacion" aria-labelledby="titulo-publicacion">
+                        <h2 class="lateral-titulo" id="titulo-publicacion">Publicación</h2>
+                        <fieldset>
+                            <legend class="solo-lector">Estado de la historia</legend>
+                            <div class="opciones">
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="publicada">
+                                    <span class="opcion-texto"><strong>Publicada</strong><span>Con enlace a su
+                                            historia completa</span></span>
+                                </label>
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="proximamente">
+                                    <span class="opcion-texto"><strong>Próximamente</strong><span>Solo se ve la
+                                            tarjeta</span></span>
+                                </label>
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="borrador" checked>
+                                    <span class="opcion-texto"><strong>Borrador</strong><span>Solo lo ve el
+                                            equipo</span></span>
+                                </label>
+                            </div>
+                        </fieldset>
+                        <div class="publicacion-botones">
+                            <button class="boton boton-primario boton-bloque" type="submit" data-boton-guardar>Guardar historia</button>
+                            <a class="boton boton-texto boton-bloque" href="historias.html">Cancelar</a>
+                        </div>
+                    </section>
+
+                    <section class="panel" aria-label="Vista previa de la tarjeta">
+                        <p class="vista-previa-etiqueta">
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                            Así se verá en el sitio
+                        </p>
+                        <article class="tarjeta-previa centrada">
+                            <span class="historia-retrato retrato-iniciales" aria-hidden="true">?</span>
+                            <h3>Nombre de la referente</h3>
+                            <p class="etiqueta-previa">Especialidad</p>
+                            <p>Aquí aparecerá el resumen de su historia.</p>
+                            <span class="enlace-morado">Leer historia →</span>
+                        </article>
+                    </section>
+
+                    <p class="nota">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+                        <span>Se guardará en <code>data/historias.json</code>.</span>
+                    </p>
+                </aside>
+            </form>
+        </main>
+    </div>
+    <div class="aviso" role="status" aria-live="polite" hidden></div>
+
+    <script src="../js/comun.js"></script>
+    <script src="js/panel.js"></script>
+    <script src="js/formularios.js"></script>
+</body>
+
+</html>

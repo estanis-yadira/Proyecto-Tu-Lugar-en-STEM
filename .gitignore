@@ -1,0 +1,8 @@
+# Dependencias (se instalan con npm install)
+node_modules/
+
+# Cuentas de administración con contraseñas cifradas: no se suben al repositorio
+servidor/usuarios.json
+
+# Archivos temporales que el servidor usa al guardar
+data/*.tmp

@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Oportunidades · Administración · Tu Lugar en STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+
+<body data-pagina="lista" data-coleccion="oportunidades">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <div class="admin">
+        <!-- Barra lateral de navegación del panel -->
+        <aside class="barra-lateral">
+            <a class="barra-marca" href="index.html">
+                <img src="../imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <span>Administración</span>
+            </a>
+
+            <nav class="menu-admin" aria-label="Secciones del panel">
+                <a href="index.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                    Resumen
+                </a>
+                <p class="menu-grupo">Contenido</p>
+                <a href="carreras.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+                    Carreras
+                    <span class="menu-contador" data-contador="carreras"></span>
+                </a>
+                <a href="historias.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                    Historias
+                    <span class="menu-contador" data-contador="historias"></span>
+                </a>
+                <a href="oportunidades.html" aria-current="page">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+                    Oportunidades
+                    <span class="menu-contador" data-contador="oportunidades"></span>
+                </a>
+            </nav>
+
+            <div class="barra-pie">
+                <a class="enlace-sitio" href="../explora-comienza.html" target="_blank" rel="noopener">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+                    <span>Ver sitio público</span>
+                </a>
+                <div class="usuaria">
+                    <span class="usuaria-avatar" aria-hidden="true" data-usuaria-iniciales>EE</span>
+                    <div class="usuaria-datos">
+                        <strong data-usuaria-nombre>Equipo editorial</strong>
+                        <span>Administradora</span>
+                    </div>
+                    <button class="boton-salir" type="button" data-cerrar-sesion title="Cerrar sesión" aria-label="Cerrar sesión">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="contenido-admin" id="contenido">
+            <nav aria-label="Ruta de navegación">
+                <ol class="migas">
+                    <li><a href="index.html">Resumen</a></li>
+                    <li><span aria-current="page">Oportunidades</span></li>
+                </ol>
+            </nav>
+
+            <div class="cabecera-pagina">
+                <div>
+                    <h1>Oportunidades</h1>
+                    <p>Becas, cursos, concursos, eventos y comunidades que se muestran en «Explora y comienza». Revisa
+                        con frecuencia las fechas límite para mantenerlas vigentes.</p>
+                </div>
+                <div class="cabecera-acciones">
+                    <a class="boton boton-primario" href="oportunidad-form.html">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        Nueva oportunidad
+                    </a>
+                </div>
+            </div>
+
+            <!-- Pestañas por categoría -->
+            <nav class="pestanas" aria-label="Categorías de oportunidades">
+                <a href="oportunidades.html" data-categoria="" aria-current="true">Todas <span class="menu-contador" data-conteo-categoria=""></span></a>
+                <a href="oportunidades.html?categoria=Becas" data-categoria="Becas">Becas <span class="menu-contador" data-conteo-categoria="Becas"></span></a>
+                <a href="oportunidades.html?categoria=Cursos" data-categoria="Cursos">Cursos <span class="menu-contador" data-conteo-categoria="Cursos"></span></a>
+                <a href="oportunidades.html?categoria=Concursos" data-categoria="Concursos">Concursos <span class="menu-contador" data-conteo-categoria="Concursos"></span></a>
+                <a href="oportunidades.html?categoria=Eventos" data-categoria="Eventos">Eventos <span class="menu-contador" data-conteo-categoria="Eventos"></span></a>
+                <a href="oportunidades.html?categoria=Comunidades" data-categoria="Comunidades">Comunidades <span class="menu-contador" data-conteo-categoria="Comunidades"></span></a>
+            </nav>
+
+            <div class="herramientas">
+                <div class="buscador">
+                    <label class="solo-lector" for="buscar-oportunidad">Buscar oportunidad</label>
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+                    <input type="search" id="buscar-oportunidad" name="buscar"
+                        placeholder="Buscar por nombre u organización">
+                </div>
+                <div class="filtros" role="group" aria-label="Filtrar por estado">
+                    <button class="filtro" type="button" data-filtro="" aria-pressed="true">Todos los estados</button>
+                    <button class="filtro" type="button" data-filtro="publicada" aria-pressed="false">Publicadas</button>
+                    <button class="filtro" type="button" data-filtro="proximamente" aria-pressed="false">Próximamente</button>
+                    <button class="filtro" type="button" data-filtro="borrador" aria-pressed="false">Borradores</button>
+                    <button class="filtro" type="button" data-filtro="vencida" aria-pressed="false">Vencidas</button>
+                </div>
+            </div>
+
+            <div class="tabla-contenedor">
+                <table class="tabla">
+                    <caption class="solo-lector">Lista de oportunidades registradas</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Oportunidad</th>
+                            <th scope="col">Categoría</th>
+                            <th scope="col">Modalidad</th>
+                            <th scope="col">Fecha / duración</th>
+                            <th scope="col">Estado</th>
+                            <th scope="col" class="columna-acciones">Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody data-lista-admin>
+                        <tr><td colspan="6" class="celda-mensaje">Cargando oportunidades…</td></tr>
+                    </tbody>
+                </table>
+            </div>
+            <div class="tabla-pie">
+                <span data-conteo></span>
+                <span>Datos: <code>data/oportunidades.json</code></span>
+            </div>
+        </main>
+    </div>
+
+    <!-- Confirmación para eliminar (se abre con #confirmar-eliminar, solo CSS) -->
+    <div class="modal" id="confirmar-eliminar" role="dialog" aria-modal="true" aria-labelledby="titulo-eliminar">
+        <div class="modal-fondo" data-cerrar-modal></div>
+        <div class="modal-caja">
+            <div class="modal-icono">
+                <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16"/><path d="M10 11v6M14 11v6"/><path d="M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12"/><path d="M9 7V4h6v3"/></svg>
+            </div>
+            <h2 id="titulo-eliminar" data-modal-titulo></h2>
+            <p>Dejará de mostrarse en «Explora y comienza». Esta acción no se puede deshacer. Si la convocatoria solo
+                cerró, puedes cambiarla a <strong>Borrador</strong> y reutilizarla el próximo año.</p>
+            <div class="modal-botones">
+                <button class="boton boton-secundario" type="button" data-cerrar-modal>Cancelar</button>
+                <button class="boton boton-peligro" type="button" data-confirmar-modal>Sí, eliminar</button>
+            </div>
+        </div>
+    </div>
+    <div class="aviso" role="status" aria-live="polite" hidden></div>
+
+    <script src="../js/comun.js"></script>
+    <script src="js/panel.js"></script>
+    <script src="js/listas.js"></script>
+</body>
+
+</html>

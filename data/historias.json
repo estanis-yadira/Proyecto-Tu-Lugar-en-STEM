@@ -1,0 +1,276 @@
+{
+  "tipos": [
+    "historica",
+    "actual"
+  ],
+  "historias": [
+    {
+      "id": "marie-curie",
+      "nombre": "Marie Curie",
+      "tipo": "historica",
+      "area": "Ciencia",
+      "especialidad": "Física y Química",
+      "pais": "Polonia / Francia",
+      "epoca": "1867 – 1934",
+      "resumen": "Fue la primera mujer en ganar un Premio Nobel y la única persona en ganarlo en dos ciencias distintas.",
+      "imagen": "imagenes/tarjetas/marie-curie.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Marie Curie fue una física y química polaco-francesa, pionera en el estudio de la radiactividad y una de las figuras más importantes de la ciencia.",
+        "titulo": "Una vida dedicada a la ciencia",
+        "historia": "Marie Curie revolucionó la ciencia con sus investigaciones sobre la radiactividad. Fue la primera mujer en recibir un Premio Nobel y la primera persona en obtenerlo en dos disciplinas científicas distintas: Física y Química.",
+        "desafios": "Curie desarrolló su trabajo en una época en la que las mujeres enfrentaban barreras para acceder a la educación superior y al reconocimiento científico. Su perseverancia y dedicación abrieron camino a futuras generaciones.",
+        "aportes": [
+          "Junto a Pierre Curie, descubrió los elementos polonio y radio.",
+          "Contribuyó al desarrollo del estudio de la radiactividad.",
+          "Desarrolló técnicas para aislar el radio y estudiar sus propiedades.",
+          "Impulsó aplicaciones de la radiación en el campo médico."
+        ],
+        "video": {
+          "url": "https://www.youtube.com/embed/Okgclx1vY8Q",
+          "creditos": "SuperCurioso en YouTube"
+        },
+        "banner": "imagenes/banners/marie-curie.svg"
+      }
+    },
+    {
+      "id": "grace-hopper",
+      "nombre": "Grace Hopper",
+      "tipo": "historica",
+      "area": "Tecnología",
+      "especialidad": "Ciencias de la Computación",
+      "pais": "Estados Unidos",
+      "epoca": "1906 – 1992",
+      "resumen": "Desarrolló el primer compilador, una herramienta que traduce las instrucciones que escribimos a código de máquina.",
+      "imagen": "imagenes/tarjetas/grace-hopper.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Grace Hopper fue una matemática y oficial de la Marina de los Estados Unidos que transformó la forma en que las personas se comunican con las computadoras.",
+        "titulo": "Hacer que las computadoras nos entiendan",
+        "historia": "Se doctoró en Matemáticas en la Universidad de Yale y, durante la Segunda Guerra Mundial, se unió a la Marina, donde programó la Harvard Mark I, una de las primeras computadoras. En 1952 creó el primer compilador, un programa que traduce instrucciones escritas por personas al lenguaje de la máquina. Defendió que los programas pudieran escribirse con palabras cercanas al inglés, una idea que dio origen al lenguaje COBOL, usado durante décadas en bancos y gobiernos.",
+        "desafios": "Cuando quiso unirse a la Marina le dijeron que era demasiado mayor y que pesaba muy poco, y tuvo que pedir un permiso especial. Muchos colegas no creían que una computadora pudiera entender algo distinto a números, pero ella insistió hasta demostrarlo.",
+        "aportes": [
+          "Creó el primer compilador de la historia.",
+          "Impulsó los lenguajes de programación cercanos al lenguaje humano, base de COBOL.",
+          "Popularizó el término «bug» para referirse a los errores de las computadoras.",
+          "Alcanzó el grado de contraalmirante y formó a generaciones de programadores."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "ada-lovelace",
+      "nombre": "Ada Lovelace",
+      "tipo": "historica",
+      "area": "Matemáticas",
+      "especialidad": "Matemáticas y Computación",
+      "pais": "Reino Unido",
+      "epoca": "1815 – 1852",
+      "resumen": "Considerada la primera programadora de la historia por escribir el primer algoritmo pensado para una máquina.",
+      "imagen": "imagenes/tarjetas/ada-lovelace.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Ada Lovelace fue una matemática británica que, más de cien años antes de que existieran las computadoras modernas, imaginó todo lo que una máquina podría llegar a hacer.",
+        "titulo": "Una mente adelantada a su tiempo",
+        "historia": "Estudió matemáticas desde niña y trabajó con el inventor Charles Babbage, quien diseñó la Máquina Analítica, un calculador mecánico programable. En 1843 tradujo un artículo sobre esa máquina y le añadió sus propias notas, más extensas que el texto original. En ellas describió un procedimiento para calcular los números de Bernoulli, considerado el primer algoritmo pensado para ser ejecutado por una máquina.",
+        "desafios": "En su época las mujeres no podían estudiar en la universidad, por lo que aprendió con tutores particulares. Publicó sus notas firmando solo con sus iniciales y su trabajo fue reconocido muchos años después de su muerte.",
+        "aportes": [
+          "Escribió el primer algoritmo pensado para una máquina.",
+          "Imaginó que las máquinas podrían trabajar con símbolos, música o imágenes, no solo con números.",
+          "Sus notas inspiraron a pioneros de la computación del siglo XX.",
+          "En su honor, un lenguaje de programación lleva su nombre: Ada."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "mae-jemison",
+      "nombre": "Mae Jemison",
+      "tipo": "historica",
+      "area": "Ingeniería",
+      "especialidad": "Ingeniería y Astronáutica",
+      "pais": "Estados Unidos",
+      "epoca": "Nacida en 1956",
+      "resumen": "Rompió las barreras de la gravedad al convertirse en la primera mujer afroamericana en viajar al espacio.",
+      "imagen": "imagenes/tarjetas/mae-jemison.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Mae Jemison es ingeniera, médica y astronauta. Desde niña soñaba con viajar al espacio y convirtió ese sueño en una carrera dedicada a la ciencia y a la educación.",
+        "titulo": "Un sueño que llegó al espacio",
+        "historia": "Estudió Ingeniería Química en la Universidad de Stanford y Medicina en la Universidad de Cornell. Trabajó como médica voluntaria en Sierra Leona y Liberia antes de ser seleccionada por la NASA. En 1992 viajó a bordo del transbordador Endeavour, donde realizó experimentos científicos durante ocho días en órbita. Después fundó una empresa de tecnología y una organización para acercar la ciencia a estudiantes.",
+        "desafios": "Creció en una época en la que casi no había astronautas mujeres ni afroamericanas, y muchas personas le decían que su sueño no era realista. Ella respondía que no debía limitarse por las ideas que otros tenían sobre ella.",
+        "aportes": [
+          "Fue la primera mujer afroamericana en viajar al espacio.",
+          "Realizó investigaciones científicas durante la misión STS-47.",
+          "Creó programas educativos para acercar la ciencia a jóvenes.",
+          "Lidera proyectos que imaginan los viajes espaciales del futuro."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "tu-youyou",
+      "nombre": "Tu Youyou",
+      "tipo": "historica",
+      "area": "Ciencia",
+      "especialidad": "Química Farmacéutica",
+      "pais": "China",
+      "epoca": "Nacida en 1930",
+      "resumen": "Combinó el método científico moderno con la medicina tradicional china para descubrir un tratamiento contra la malaria.",
+      "imagen": "imagenes/tarjetas/tu-youyou.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Tu Youyou es una científica farmacéutica china cuyo descubrimiento ha salvado millones de vidas en todo el mundo.",
+        "titulo": "Una respuesta en un texto antiguo",
+        "historia": "En 1969 fue elegida para dirigir un equipo que buscaba un tratamiento contra la malaria. Revisó miles de recetas de la medicina tradicional china y encontró, en un texto de más de 1600 años, una referencia a la planta Artemisia annua. Descubrió que extrayendo sus compuestos a baja temperatura se conservaba su efecto, y así obtuvo la artemisinina. En 2015 recibió el Premio Nobel de Medicina.",
+        "desafios": "Trabajó en una época de grandes dificultades en su país y con muy pocos recursos. No tenía doctorado ni había estudiado en el extranjero, y antes de los ensayos en pacientes se ofreció como voluntaria para comprobar que el extracto era seguro.",
+        "aportes": [
+          "Descubrió la artemisinina, base de los tratamientos actuales contra la malaria.",
+          "Unió la medicina tradicional con el método científico moderno.",
+          "Fue la primera mujer china en recibir un Premio Nobel en ciencias.",
+          "Su trabajo ha ayudado a salvar millones de vidas."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "katherine-johnson",
+      "nombre": "Katherine Johnson",
+      "tipo": "historica",
+      "area": "Matemáticas",
+      "especialidad": "Matemáticas",
+      "pais": "Estados Unidos",
+      "epoca": "1918 – 2020",
+      "resumen": "Sus cálculos fueron fundamentales para las misiones de la NASA y para la llegada del Apolo 11 a la Luna.",
+      "imagen": "imagenes/tarjetas/katherine-jonhson.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Katherine Johnson fue una matemática estadounidense cuyos cálculos ayudaron a llevar a los primeros astronautas al espacio y de regreso a la Tierra.",
+        "titulo": "Los números detrás de los viajes espaciales",
+        "historia": "Desde pequeña destacó en matemáticas y terminó la universidad a los 18 años. En 1953 empezó a trabajar como «computadora humana» en la agencia que luego sería la NASA. Calculó la trayectoria del primer vuelo espacial estadounidense en 1961 y, en 1962, el astronauta John Glenn pidió que ella verificara los cálculos de las computadoras antes de su viaje orbital. También participó en los cálculos de la misión Apolo 11.",
+        "desafios": "Trabajó en un entorno marcado por la segregación racial y la discriminación hacia las mujeres. Al inicio no la dejaban participar en las reuniones del equipo, pero insistió en estar presente porque su trabajo era parte de cada misión. Su historia inspiró la película «Talentos ocultos».",
+        "aportes": [
+          "Calculó trayectorias clave para los primeros vuelos espaciales de Estados Unidos.",
+          "Verificó los cálculos de la órbita de John Glenn alrededor de la Tierra.",
+          "Contribuyó a la misión Apolo 11 que llegó a la Luna.",
+          "Recibió la Medalla Presidencial de la Libertad en 2015."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "radia-perlman",
+      "nombre": "Radia Perlman",
+      "tipo": "historica",
+      "area": "Ingeniería",
+      "especialidad": "Ingeniería de Redes",
+      "pais": "Estados Unidos",
+      "epoca": "Nacida en 1951",
+      "resumen": "Creó un protocolo que permite conectar redes de forma masiva y sentó bases para el funcionamiento de Internet.",
+      "imagen": "imagenes/tarjetas/radia-perlman.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Radia Perlman es una ingeniera de software y redes cuyas ideas permiten que millones de dispositivos se conecten de forma ordenada y sin bloquearse.",
+        "titulo": "Ordenar el camino de los datos",
+        "historia": "Estudió Matemáticas en el MIT, donde también realizó su doctorado. Trabajando en la empresa Digital Equipment Corporation, en 1985 inventó el algoritmo del árbol de expansión (Spanning Tree Protocol), que evita que la información quede dando vueltas sin fin dentro de una red. Gracias a él fue posible construir redes grandes y confiables. Hoy tiene más de cien patentes y escribió libros que se usan para enseñar redes en todo el mundo.",
+        "desafios": "Fue una de las pocas mujeres en su carrera en el MIT. Aunque a menudo la llaman «la madre de Internet», ella prefiere destacar que Internet es el resultado del trabajo de muchas personas.",
+        "aportes": [
+          "Inventó el protocolo Spanning Tree, base de las redes Ethernet.",
+          "Diseñó protocolos que hacen las redes más seguras y eficientes.",
+          "Escribió libros de referencia sobre redes de computadoras.",
+          "Fue incluida en el Salón de la Fama de Internet en 2014."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "rosalind-franklin",
+      "nombre": "Rosalind Franklin",
+      "tipo": "historica",
+      "area": "Ciencia",
+      "especialidad": "Química",
+      "pais": "Reino Unido",
+      "epoca": "1920 – 1958",
+      "resumen": "Capturó la famosa «Fotografía 51», la imagen de rayos X que ayudó a revelar la estructura del ADN.",
+      "imagen": "imagenes/tarjetas/rosalind-franklin.svg",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Rosalind Franklin fue una química británica experta en cristalografía de rayos X, una técnica que permite ver cómo están ordenadas las moléculas.",
+        "titulo": "La imagen que reveló la doble hélice",
+        "historia": "Estudió Química en la Universidad de Cambridge. En el King's College de Londres usó rayos X para estudiar el ADN y, en 1952, junto a su estudiante Raymond Gosling, obtuvo la «Fotografía 51». Esa imagen mostraba claramente la forma de hélice del ADN y fue clave para que en 1953 se describiera su estructura de doble hélice. También hizo importantes estudios sobre el carbón y sobre la estructura de los virus.",
+        "desafios": "Sus datos fueron mostrados a otros investigadores sin su conocimiento, y durante años no recibió el reconocimiento que merecía. Murió a los 37 años, antes de que se entregara el Premio Nobel por el descubrimiento de la estructura del ADN.",
+        "aportes": [
+          "Obtuvo la «Fotografía 51», clave para descubrir la estructura del ADN.",
+          "Perfeccionó técnicas de cristalografía de rayos X.",
+          "Estudió la estructura de virus como el del mosaico del tabaco.",
+          "Investigó el carbón y el grafito, aportes útiles para la industria."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "katie-bouman",
+      "nombre": "Katie Bouman",
+      "tipo": "actual",
+      "area": "Tecnología",
+      "especialidad": "Ingeniería e Imágenes Computacionales",
+      "pais": "Estados Unidos",
+      "cargoActual": "Profesora en el Instituto de Tecnología de California (Caltech)",
+      "perfil": "",
+      "consejo": "",
+      "autorizacion": false,
+      "resumen": "Formó parte del equipo que desarrolló algoritmos para obtener la primera imagen de un agujero negro, publicada en 2019.",
+      "imagen": "",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "Katie Bouman es ingeniera e investigadora en imágenes computacionales: combina programación, matemáticas y física para obtener imágenes de lo que el ojo no puede ver.",
+        "titulo": "Ver lo invisible con algoritmos",
+        "historia": "Estudió Ingeniería Eléctrica y realizó su doctorado en el MIT, donde trabajó en métodos para reconstruir imágenes a partir de datos incompletos. Se unió al proyecto internacional Event Horizon Telescope, que conectó radiotelescopios de distintos continentes como si fueran uno solo del tamaño de la Tierra. En abril de 2019 el equipo presentó la primera imagen de un agujero negro, ubicado en la galaxia M87. Hoy enseña e investiga en Caltech.",
+        "desafios": "Cuando la imagen se publicó, recibió mucha atención en redes sociales y también críticas injustas. Ella respondió destacando que el logro fue de un equipo de más de doscientas personas, y que el trabajo colaborativo es la base de la ciencia.",
+        "aportes": [
+          "Participó en el desarrollo de algoritmos para reconstruir la imagen de un agujero negro.",
+          "Formó parte del proyecto internacional Event Horizon Telescope.",
+          "Investiga nuevas técnicas de imágenes computacionales para la ciencia.",
+          "Inspira a estudiantes a combinar programación, física y matemáticas."
+        ],
+        "video": null,
+        "banner": ""
+      }
+    },
+    {
+      "id": "sdkajdas",
+      "nombre": "sdkajdas",
+      "tipo": "historica",
+      "area": "Matemáticas",
+      "especialidad": "fisica",
+      "pais": "peru",
+      "epoca": "1989",
+      "cargoActual": "",
+      "perfil": "",
+      "consejo": "",
+      "autorizacion": false,
+      "resumen": "jadkjakdjaskda",
+      "imagen": "imagenes/subidas/mujer-df3e3807.png",
+      "estado": "publicada",
+      "detalle": {
+        "introduccion": "jdkajdkad",
+        "titulo": "jasdkajskdjada",
+        "historia": "jadkasjdksjdjd",
+        "desafios": "jsdkadja",
+        "aportes": [
+          "desucubrio"
+        ],
+        "video": null,
+        "banner": ""
+      },
+      "actualizado": "2026-12-02T16:14:28.102Z"
+    }
+  ]
+}

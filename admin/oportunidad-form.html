@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Nueva oportunidad · Administración · Tu Lugar en STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+
+<body data-pagina="formulario" data-coleccion="oportunidades">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <div class="admin">
+        <!-- Barra lateral de navegación del panel -->
+        <aside class="barra-lateral">
+            <a class="barra-marca" href="index.html">
+                <img src="../imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <span>Administración</span>
+            </a>
+
+            <nav class="menu-admin" aria-label="Secciones del panel">
+                <a href="index.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                    Resumen
+                </a>
+                <p class="menu-grupo">Contenido</p>
+                <a href="carreras.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+                    Carreras
+                    <span class="menu-contador" data-contador="carreras"></span>
+                </a>
+                <a href="historias.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                    Historias
+                    <span class="menu-contador" data-contador="historias"></span>
+                </a>
+                <a href="oportunidades.html" aria-current="page">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+                    Oportunidades
+                    <span class="menu-contador" data-contador="oportunidades"></span>
+                </a>
+            </nav>
+
+            <div class="barra-pie">
+                <a class="enlace-sitio" href="../explora-comienza.html" target="_blank" rel="noopener">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+                    <span>Ver sitio público</span>
+                </a>
+                <div class="usuaria">
+                    <span class="usuaria-avatar" aria-hidden="true" data-usuaria-iniciales>EE</span>
+                    <div class="usuaria-datos">
+                        <strong data-usuaria-nombre>Equipo editorial</strong>
+                        <span>Administradora</span>
+                    </div>
+                    <button class="boton-salir" type="button" data-cerrar-sesion title="Cerrar sesión" aria-label="Cerrar sesión">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="contenido-admin" id="contenido">
+            <nav aria-label="Ruta de navegación">
+                <ol class="migas">
+                    <li><a href="index.html">Resumen</a></li>
+                    <li><a href="oportunidades.html">Oportunidades</a></li>
+                    <li><span aria-current="page" data-titulo-form>Nueva oportunidad</span></li>
+                </ol>
+            </nav>
+
+            <div class="cabecera-pagina">
+                <div>
+                    <h1 data-titulo-form>Nueva oportunidad</h1>
+                    <p>Comparte una beca, curso, concurso, evento o comunidad. Los campos con <span
+                            class="obligatorio">*</span> son obligatorios.</p>
+                </div>
+            </div>
+
+            <form class="formulario" data-formulario>
+                <div class="formulario-principal">
+                    <div class="alerta-form" role="alert" tabindex="-1" hidden></div>
+
+                    <!-- 1. Categoría -->
+                    <section class="form-seccion" aria-labelledby="sec-categoria">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-categoria">¿Qué tipo de oportunidad es?</h2>
+                                <p>Define el filtro y el ícono con el que aparecerá.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <fieldset class="campo">
+                                <legend class="solo-lector">Categoría <span class="obligatorio">*</span></legend>
+                                <div class="opciones">
+                                    <label class="opcion">
+                                        <input type="radio" name="categoria" value="Becas" required>
+                                        <img src="../imagenes/icons/beca.svg" alt="">
+                                        <span class="opcion-texto"><strong>Beca</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="categoria" id="categoria-curso" value="Cursos">
+                                        <img src="../imagenes/icons/curso.svg" alt="">
+                                        <span class="opcion-texto"><strong>Curso</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="categoria" value="Concursos">
+                                        <img src="../imagenes/icons/trofeo.svg" alt="">
+                                        <span class="opcion-texto"><strong>Concurso</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="categoria" value="Eventos">
+                                        <img src="../imagenes/icons/eventos.svg" alt="">
+                                        <span class="opcion-texto"><strong>Evento</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="categoria" value="Comunidades">
+                                        <img src="../imagenes/icons/comunidades.svg" alt="">
+                                        <span class="opcion-texto"><strong>Comunidad</strong></span>
+                                    </label>
+                                </div>
+                                <span class="ayuda">Si eliges <strong>Curso</strong>, aparecerán campos extra como
+                                    nivel, duración y requisitos.</span>
+                            </fieldset>
+                        </div>
+                    </section>
+
+                    <!-- 2. Información -->
+                    <section class="form-seccion" aria-labelledby="sec-info">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-info">Información principal</h2>
+                                <p>Lo que verán en la tarjeta de la oportunidad.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="titulo">Nombre <span class="obligatorio">*</span></label>
+                                <input type="text" id="titulo" name="titulo" required maxlength="80"
+                                    placeholder="Ej. Beca Mujeres en Ciencia 2027">
+                            </div>
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="organizacion">Organización <span class="obligatorio">*</span></label>
+                                    <input type="text" id="organizacion" name="organizacion" required
+                                        placeholder="¿Quién la ofrece?">
+                                </div>
+                                <div class="campo">
+                                    <label for="area">Área STEM</label>
+                                    <select id="area" name="area">
+                                        <option>Todas las áreas</option>
+                                        <option>Ciencia</option>
+                                        <option>Tecnología</option>
+                                        <option>Ingeniería</option>
+                                        <option>Matemáticas</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="campo">
+                                <label for="descripcion">Descripción <span class="obligatorio">*</span></label>
+                                <textarea id="descripcion" name="descripcion" required maxlength="140" rows="3"
+                                    aria-describedby="ayuda-descripcion"
+                                    placeholder="Ej. Apoyo para mujeres interesadas en estudiar carreras científicas y tecnológicas."></textarea>
+                                <span class="ayuda" id="ayuda-descripcion">Máximo 140 caracteres.</span>
+                            </div>
+                            <div class="campo">
+                                <label for="publico">¿A quién está dirigida? <span
+                                        class="opcional">(opcional)</span></label>
+                                <input type="text" id="publico" name="publico"
+                                    placeholder="Ej. Estudiantes de 4.° y 5.° de secundaria">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Detalles del curso: solo se muestra si la categoría es «Curso» -->
+                    <section class="form-seccion solo-curso" aria-labelledby="sec-curso">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-curso">Detalles del curso</h2>
+                                <p>Ayudan a decidir si el curso encaja con su tiempo y nivel.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="nivel">Nivel</label>
+                                    <select id="nivel" name="nivel">
+                                        <option>Básico</option>
+                                        <option>Intermedio</option>
+                                        <option>Avanzado</option>
+                                    </select>
+                                </div>
+                                <div class="campo">
+                                    <label for="duracion">Duración</label>
+                                    <input type="text" id="duracion" name="duracion"
+                                        placeholder="Ej. 6 horas a tu ritmo">
+                                </div>
+                            </div>
+                            <fieldset class="campo">
+                                <legend>Costo</legend>
+                                <div class="opciones">
+                                    <label class="opcion">
+                                        <input type="radio" name="costo" value="Gratuito" checked>
+                                        <span class="opcion-texto"><strong>Gratuito</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="costo" value="Con beca">
+                                        <span class="opcion-texto"><strong>Con beca disponible</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="costo" value="De pago">
+                                        <span class="opcion-texto"><strong>De pago</strong></span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                            <div class="campo">
+                                <label for="certificacion">Certificación <span class="opcional">(opcional)</span></label>
+                                <input type="text" id="certificacion" name="certificacion"
+                                    placeholder="Ej. Certificado gratuito al completar el curso">
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- Página de detalle (aplica a todas las categorías) -->
+                    <section class="form-seccion" aria-labelledby="sec-pagina">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-pagina">Página de la oportunidad</h2>
+                                <p>Contenido que verán al presionar «Ver detalles».</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="descripcion-completa">Descripción completa <span class="opcional">(necesaria para publicar)</span></label>
+                                <textarea id="descripcion-completa" name="detalleDescripcion" rows="4" maxlength="2000"
+                                    placeholder="De qué trata, qué se aprende o se gana y para quién está pensada."></textarea>
+                            </div>
+                            <div class="campo">
+                                <span class="etiqueta-campo" id="titulo-beneficios">¿Por qué participar?</span>
+                                <span class="ayuda">Hasta tres beneficios breves que se mostrarán como tarjetas.</span>
+                                <ol class="lista-campos" aria-labelledby="titulo-beneficios">
+                                    <li><span class="numero" aria-hidden="true">1</span>
+                                        <div class="campos-fila">
+                                            <div class="campo"><label class="solo-lector" for="beneficio-1">Beneficio 1</label><input type="text" id="beneficio-1" name="beneficioTitulo" maxlength="80" placeholder="Ej. Aprende desde lo básico"></div>
+                                            <div class="campo"><label class="solo-lector" for="beneficio-1-desc">Descripción del beneficio 1</label><input type="text" id="beneficio-1-desc" name="beneficioDescripcion" maxlength="300" placeholder="Descripción breve"></div>
+                                        </div>
+                                    </li>
+                                    <li><span class="numero" aria-hidden="true">2</span>
+                                        <div class="campos-fila">
+                                            <div class="campo"><label class="solo-lector" for="beneficio-2">Beneficio 2</label><input type="text" id="beneficio-2" name="beneficioTitulo" maxlength="80" placeholder="Ej. Avanza a tu ritmo"></div>
+                                            <div class="campo"><label class="solo-lector" for="beneficio-2-desc">Descripción del beneficio 2</label><input type="text" id="beneficio-2-desc" name="beneficioDescripcion" maxlength="300" placeholder="Descripción breve"></div>
+                                        </div>
+                                    </li>
+                                    <li><span class="numero" aria-hidden="true">3</span>
+                                        <div class="campos-fila">
+                                            <div class="campo"><label class="solo-lector" for="beneficio-3">Beneficio 3</label><input type="text" id="beneficio-3" name="beneficioTitulo" maxlength="80" placeholder="Ej. Conoce a otras chicas"></div>
+                                            <div class="campo"><label class="solo-lector" for="beneficio-3-desc">Descripción del beneficio 3</label><input type="text" id="beneficio-3-desc" name="beneficioDescripcion" maxlength="300" placeholder="Descripción breve"></div>
+                                        </div>
+                                    </li>
+                                </ol>
+                            </div>
+                            <div class="campo">
+                                <span class="etiqueta-campo" id="titulo-requisitos">Requisitos</span>
+                                <ul class="lista-campos" aria-labelledby="titulo-requisitos">
+                                    <li><span class="numero" aria-hidden="true">•</span>
+                                        <div class="campo"><label class="solo-lector" for="requisito-1">Requisito 1</label><input type="text" id="requisito-1" name="requisitos" maxlength="300" placeholder="Ej. Contar con un dispositivo con acceso a internet."></div>
+                                    </li>
+                                    <li><span class="numero" aria-hidden="true">•</span>
+                                        <div class="campo"><label class="solo-lector" for="requisito-2">Requisito 2</label><input type="text" id="requisito-2" name="requisitos" maxlength="300" placeholder="Ej. Disponer de tiempo para completar las actividades."></div>
+                                    </li>
+                                </ul>
+                                <button class="boton-agregar" type="button">
+                                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                                    Agregar requisito
+                                </button>
+                            </div>
+                            <div class="campo">
+                                <span class="etiqueta-campo">Ilustración <span
+                                        class="opcional">(opcional)</span></span>
+                                <label class="zona-archivo" for="banner">
+                                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4"/><path d="M7 9l5-5 5 5"/><path d="M4 20h16"/></svg>
+                                    <strong>Arrastra una imagen o <span>búscala en tu equipo</span></strong>
+                                    <span class="ayuda">SVG, PNG, JPG o WEBP de hasta 3 MB.</span>
+                                    <input type="file" id="banner" name="banner" accept=".svg,.png,.jpg,.jpeg,.webp">
+                                    <span class="archivo-actual" data-archivo-actual hidden></span>
+                                </label>
+                            </div>
+                        </div>
+                    </section>
+
+                    <!-- 3. Fechas y lugar -->
+                    <section class="form-seccion" aria-labelledby="sec-fechas">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-fechas">Fechas y lugar</h2>
+                                <p>Ayuda a que no se pierdan la convocatoria.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <fieldset class="campo">
+                                <legend>Modalidad</legend>
+                                <div class="opciones">
+                                    <label class="opcion">
+                                        <input type="radio" name="modalidad" value="Online" checked>
+                                        <span class="opcion-texto"><strong>Online</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="modalidad" value="Presencial">
+                                        <span class="opcion-texto"><strong>Presencial</strong></span>
+                                    </label>
+                                    <label class="opcion">
+                                        <input type="radio" name="modalidad" value="Híbrido">
+                                        <span class="opcion-texto"><strong>Híbrido</strong></span>
+                                    </label>
+                                </div>
+                            </fieldset>
+                            <div class="campo">
+                                <label for="ubicacion">Ubicación <span class="opcional">(si es presencial)</span></label>
+                                <input type="text" id="ubicacion" name="ubicacion" placeholder="Ej. Lima, Perú">
+                            </div>
+                            <div class="campos-fila">
+                                <div class="campo">
+                                    <label for="fecha-inicio">Fecha de inicio</label>
+                                    <input type="date" id="fecha-inicio" name="fechaInicio">
+                                </div>
+                                <div class="campo">
+                                    <label for="fecha-limite">Fecha límite de postulación</label>
+                                    <input type="date" id="fecha-limite" name="fechaLimite">
+                                </div>
+                            </div>
+                            <label class="interruptor">
+                                <span class="interruptor-texto">
+                                    <strong>Disponible todo el año</strong>
+                                    <span>Actívalo para comunidades o recursos sin fecha de cierre.</span>
+                                </span>
+                                <input type="checkbox" name="permanente">
+                                <span class="interruptor-pista" aria-hidden="true"></span>
+                            </label>
+                        </div>
+                    </section>
+
+                    <!-- 4. Enlace -->
+                    <section class="form-seccion" aria-labelledby="sec-enlace">
+                        <div class="form-seccion-cabecera">
+                            <span class="paso" aria-hidden="true"></span>
+                            <div>
+                                <h2 id="sec-enlace">Enlace</h2>
+                                <p>Página oficial donde podrán postular o inscribirse.</p>
+                            </div>
+                        </div>
+                        <div class="form-seccion-cuerpo">
+                            <div class="campo">
+                                <label for="enlace">Enlace oficial <span class="obligatorio">*</span></label>
+                                <input type="url" id="enlace" name="enlace" required placeholder="https://">
+                            </div>
+                        </div>
+                    </section>
+                </div>
+
+                <!-- Columna lateral: publicación y vista previa -->
+                <aside class="formulario-lateral">
+                    <section class="panel publicacion" aria-labelledby="titulo-publicacion">
+                        <h2 class="lateral-titulo" id="titulo-publicacion">Publicación</h2>
+                        <fieldset>
+                            <legend class="solo-lector">Estado de la oportunidad</legend>
+                            <div class="opciones">
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="publicada">
+                                    <span class="opcion-texto"><strong>Publicada</strong><span>Visible con su
+                                            enlace</span></span>
+                                </label>
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="proximamente">
+                                    <span class="opcion-texto"><strong>Próximamente</strong><span>Visible, sin
+                                            enlace todavía</span></span>
+                                </label>
+                                <label class="opcion">
+                                    <input type="radio" name="estado" value="borrador" checked>
+                                    <span class="opcion-texto"><strong>Borrador</strong><span>Solo lo ve el
+                                            equipo</span></span>
+                                </label>
+                            </div>
+                        </fieldset>
+                        <div class="publicacion-botones">
+                            <button class="boton boton-primario boton-bloque" type="submit" data-boton-guardar>Guardar
+                                oportunidad</button>
+                            <a class="boton boton-texto boton-bloque" href="oportunidades.html">Cancelar</a>
+                        </div>
+                    </section>
+
+                    <section class="panel" aria-label="Vista previa de la tarjeta">
+                        <p class="vista-previa-etiqueta">
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg>
+                            Así se verá en el sitio
+                        </p>
+                        <article class="tarjeta-previa">
+                            <img src="../imagenes/icons/beca.svg" alt="">
+                            <p class="etiqueta-previa">Becas</p>
+                            <h3>Nombre de la oportunidad</h3>
+                            <p>Aquí aparecerá la descripción que escribas.</p>
+                            <span class="enlace-morado">Ver detalles →</span>
+                        </article>
+                    </section>
+
+                    <p class="nota">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v5"/><path d="M12 8h.01"/></svg>
+                        <span>Se guardará en <code>data/oportunidades.json</code>.</span>
+                    </p>
+                </aside>
+            </form>
+        </main>
+    </div>
+    <div class="aviso" role="status" aria-live="polite" hidden></div>
+
+    <script src="../js/comun.js"></script>
+    <script src="js/panel.js"></script>
+    <script src="js/formularios.js"></script>
+</body>
+
+</html>

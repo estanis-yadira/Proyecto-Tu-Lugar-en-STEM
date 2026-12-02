@@ -1,0 +1,361 @@
+{
+  "categorias": [
+    "Becas",
+    "Cursos",
+    "Concursos",
+    "Eventos",
+    "Comunidades"
+  ],
+  "oportunidades": [
+    {
+      "id": "beca-18",
+      "titulo": "Beca 18",
+      "categoria": "Becas",
+      "organizacion": "PRONABEC – Ministerio de Educación del Perú",
+      "area": "Todas las áreas",
+      "descripcion": "Beca del Estado peruano que financia estudios de pregrado para jóvenes con alto rendimiento académico.",
+      "publico": "Estudiantes y egresadas de secundaria en el Perú",
+      "modalidad": "Presencial",
+      "ubicacion": "Universidades e institutos elegibles del Perú",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": false,
+      "enlace": "https://www.pronabec.gob.pe/beca-18/",
+      "icono": "imagenes/icons/beca.svg",
+      "estado": "publicada",
+      "nivel": "",
+      "duracion": "",
+      "costo": "",
+      "certificacion": "",
+      "banner": "",
+      "detalle": {
+        "descripcion": "Beca 18 es el programa de becas más grande del Perú. Financia estudios de pregrado en universidades e institutos elegibles para jóvenes con alto rendimiento académico y en situación de pobreza, vulnerabilidad u otras condiciones priorizadas. Es una gran oportunidad para estudiar una carrera STEM sin que el costo sea una barrera.",
+        "beneficios": [
+          {
+            "titulo": "Estudios financiados",
+            "descripcion": "Cubre los costos académicos de la carrera elegida."
+          },
+          {
+            "titulo": "Apoyo para vivir y estudiar",
+            "descripcion": "Puede incluir alimentación, movilidad y materiales, según la convocatoria."
+          },
+          {
+            "titulo": "Acompañamiento",
+            "descripcion": "Las becarias reciben seguimiento durante sus estudios."
+          }
+        ],
+        "requisitos": [
+          "Tener nacionalidad peruana y haber cursado la secundaria en el Perú.",
+          "Contar con alto rendimiento académico.",
+          "Cumplir las condiciones socioeconómicas y de modalidad indicadas en la convocatoria vigente."
+        ]
+      }
+    },
+    {
+      "id": "introduccion-python",
+      "titulo": "Introducción a Python (CS50P)",
+      "categoria": "Cursos",
+      "organizacion": "Universidad de Harvard",
+      "area": "Tecnología",
+      "descripcion": "Un punto de partida para familiarizarte con la programación y practicar lógica.",
+      "publico": "Principiantes, sin experiencia previa en programación",
+      "modalidad": "Online",
+      "ubicacion": "",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": true,
+      "enlace": "https://cs50.harvard.edu/python/",
+      "icono": "imagenes/icons/curso.svg",
+      "estado": "publicada",
+      "nivel": "Básico",
+      "duracion": "Unas 10 semanas a tu ritmo",
+      "costo": "Gratuito",
+      "certificacion": "Certificado gratuito de CS50 al aprobar todos los ejercicios.",
+      "banner": "imagenes/banners/laptop-codigo.svg",
+      "detalle": {
+        "descripcion": "CS50's Introduction to Programming with Python es un curso de la Universidad de Harvard que enseña a programar desde cero con Python, uno de los lenguajes más usados en el mundo. A través de clases en video y ejercicios prácticos aprenderás funciones, condicionales, bucles y cómo resolver problemas paso a paso. Las clases están en inglés y cuentan con subtítulos.",
+        "beneficios": [
+          {
+            "titulo": "Desde cero",
+            "descripcion": "No necesitas saber programar para empezar."
+          },
+          {
+            "titulo": "Práctica real",
+            "descripcion": "Cada semana resuelves ejercicios que se revisan automáticamente."
+          },
+          {
+            "titulo": "Una universidad reconocida",
+            "descripcion": "Aprende con materiales de Harvard sin pagar nada."
+          }
+        ],
+        "requisitos": [
+          "Contar con una computadora con acceso a internet.",
+          "Tener nociones básicas de inglés o apoyarte en los subtítulos.",
+          "Crear una cuenta gratuita para enviar tus ejercicios."
+        ]
+      }
+    },
+    {
+      "id": "girls-in-ict-day",
+      "titulo": "Día de las Niñas en las TIC",
+      "categoria": "Eventos",
+      "organizacion": "Unión Internacional de Telecomunicaciones (UIT)",
+      "area": "Tecnología",
+      "descripcion": "Jornada mundial para que niñas y jóvenes conozcan carreras en tecnologías de la información.",
+      "publico": "Niñas y jóvenes interesadas en la tecnología",
+      "modalidad": "Híbrido",
+      "ubicacion": "Actividades en distintos países",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": false,
+      "enlace": "https://www.itu.int/women-and-girls/girls-in-ict/",
+      "icono": "imagenes/icons/eventos.svg",
+      "estado": "publicada",
+      "nivel": "",
+      "duracion": "",
+      "costo": "",
+      "certificacion": "",
+      "banner": "",
+      "detalle": {
+        "descripcion": "El Día Internacional de las Niñas en las TIC se celebra cada año el cuarto jueves de abril. Ese día, organizaciones, empresas y universidades de todo el mundo realizan charlas, talleres y visitas para que más niñas y jóvenes conozcan y se animen a estudiar carreras de tecnología.",
+        "beneficios": [
+          {
+            "titulo": "Conoce referentes",
+            "descripcion": "Escucha a mujeres que trabajan en tecnología."
+          },
+          {
+            "titulo": "Talleres prácticos",
+            "descripcion": "Participa en actividades de programación, robótica y más."
+          },
+          {
+            "titulo": "Red de contactos",
+            "descripcion": "Conecta con chicas que comparten tus intereses."
+          }
+        ],
+        "requisitos": [
+          "Revisar en el sitio oficial las actividades disponibles en tu país.",
+          "Inscribirte en el evento que elijas, si este lo solicita."
+        ]
+      }
+    },
+    {
+      "id": "chicas-en-tecnologia",
+      "titulo": "Chicas en Tecnología",
+      "categoria": "Comunidades",
+      "organizacion": "Chicas en Tecnología",
+      "area": "Tecnología",
+      "descripcion": "Comunidad que impulsa a adolescentes mujeres a crear soluciones con tecnología.",
+      "publico": "Adolescentes y jóvenes de Latinoamérica",
+      "modalidad": "Online",
+      "ubicacion": "",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": true,
+      "enlace": "https://chicasentecnologia.org/",
+      "icono": "imagenes/icons/comunidades.svg",
+      "estado": "publicada",
+      "nivel": "",
+      "duracion": "",
+      "costo": "",
+      "certificacion": "",
+      "banner": "",
+      "detalle": {
+        "descripcion": "Chicas en Tecnología es una organización sin fines de lucro nacida en Argentina que busca reducir la brecha de género en tecnología. Ofrece programas, recursos y espacios donde adolescentes mujeres aprenden a programar, desarrollan proyectos con impacto social y conocen a otras chicas con sus mismos intereses.",
+        "beneficios": [
+          {
+            "titulo": "Aprendizaje gratuito",
+            "descripcion": "Accede a programas y materiales para aprender tecnología."
+          },
+          {
+            "titulo": "Proyectos con propósito",
+            "descripcion": "Crea soluciones para problemas de tu comunidad."
+          },
+          {
+            "titulo": "Comunidad",
+            "descripcion": "Encuentra mentoras y compañeras que te acompañen."
+          }
+        ],
+        "requisitos": [
+          "Revisar en el sitio oficial los programas abiertos y la edad requerida.",
+          "Contar con acceso a internet para participar en las actividades online."
+        ]
+      }
+    },
+    {
+      "id": "excel-basico-intermedio",
+      "titulo": "Excel de básico a intermedio",
+      "categoria": "Cursos",
+      "organizacion": "Santander Open Academy",
+      "area": "Tecnología",
+      "descripcion": "Curso en línea para aprender fundamentos de Excel y avanzar a tu ritmo.",
+      "publico": "Personas que quieren empezar desde un nivel básico",
+      "modalidad": "Online",
+      "ubicacion": "",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": true,
+      "enlace": "https://app.santanderopenacademy.com/es/course/excel",
+      "icono": "imagenes/icons/curso.svg",
+      "estado": "publicada",
+      "nivel": "Básico",
+      "duracion": "6 horas a tu ritmo",
+      "costo": "Gratuito",
+      "certificacion": "Consulta las condiciones en el sitio oficial.",
+      "banner": "imagenes/banners/excel.svg",
+      "detalle": {
+        "descripcion": "Este curso de Santander Open Academy te permite aprender Excel, una herramienta utilizada para organizar y analizar datos, crear tablas y apoyar decisiones. Está pensado para personas que desean comenzar desde un nivel básico y avanzar a su propio ritmo.",
+        "beneficios": [
+          {
+            "titulo": "Aprende desde lo básico",
+            "descripcion": "Avanza con conceptos y ejercicios introductorios."
+          },
+          {
+            "titulo": "Avanza a tu ritmo",
+            "descripcion": "Organiza las sesiones según tu tiempo disponible."
+          },
+          {
+            "titulo": "Refuerza tus habilidades",
+            "descripcion": "Practica el manejo de datos y fórmulas en hojas de cálculo."
+          }
+        ],
+        "requisitos": [
+          "Contar con un dispositivo con acceso a internet.",
+          "Disponer de tiempo para completar las actividades.",
+          "Verificar en el sitio oficial los requisitos de edad, inscripción y certificación."
+        ]
+      },
+      "actualizado": "2026-12-01T00:49:28.188Z"
+    },
+    {
+      "id": "nasa-space-apps",
+      "titulo": "NASA Space Apps Challenge",
+      "categoria": "Concursos",
+      "organizacion": "NASA",
+      "area": "Todas las áreas",
+      "descripcion": "Hackatón internacional donde equipos crean soluciones con datos abiertos de la NASA.",
+      "publico": "Personas de todas las edades y niveles de experiencia",
+      "modalidad": "Híbrido",
+      "ubicacion": "Sedes locales en distintos países y participación virtual",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": false,
+      "enlace": "https://www.spaceappschallenge.org/",
+      "icono": "imagenes/icons/trofeo.svg",
+      "estado": "publicada",
+      "nivel": "",
+      "duracion": "",
+      "costo": "",
+      "certificacion": "",
+      "banner": "",
+      "detalle": {
+        "descripcion": "El NASA Space Apps Challenge es uno de los hackatones más grandes del mundo. Durante un fin de semana, equipos de distintos países trabajan en retos propuestos por la NASA sobre la Tierra y el espacio, usando datos abiertos para crear aplicaciones, visualizaciones o prototipos. No necesitas ser experta: se valoran la creatividad y el trabajo en equipo.",
+        "beneficios": [
+          {
+            "titulo": "Aprende haciendo",
+            "descripcion": "Resuelve un reto real en pocos días."
+          },
+          {
+            "titulo": "Trabajo en equipo",
+            "descripcion": "Colabora con personas de distintas carreras y edades."
+          },
+          {
+            "titulo": "Reconocimiento global",
+            "descripcion": "Los mejores proyectos son premiados por la NASA."
+          }
+        ],
+        "requisitos": [
+          "Registrarte en el sitio oficial antes de la fecha del evento.",
+          "Formar un equipo o unirte a uno durante el hackatón.",
+          "Revisar las condiciones de edad de tu sede local."
+        ]
+      }
+    },
+    {
+      "id": "technovation-girls",
+      "titulo": "Technovation Girls",
+      "categoria": "Concursos",
+      "organizacion": "Technovation",
+      "area": "Tecnología",
+      "descripcion": "Concurso mundial para chicas que crean aplicaciones que resuelven problemas de su comunidad.",
+      "publico": "Chicas de 8 a 18 años",
+      "modalidad": "Online",
+      "ubicacion": "",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": false,
+      "enlace": "https://www.technovation.org/",
+      "icono": "imagenes/icons/trofeo.svg",
+      "estado": "publicada",
+      "nivel": "",
+      "duracion": "",
+      "costo": "",
+      "certificacion": "",
+      "banner": "",
+      "detalle": {
+        "descripcion": "Technovation Girls invita a chicas de todo el mundo a identificar un problema de su comunidad y resolverlo con una aplicación móvil o un proyecto de inteligencia artificial. Durante varios meses, los equipos aprenden programación, diseño y emprendimiento con el apoyo de mentoras, y presentan sus proyectos en una competencia internacional.",
+        "beneficios": [
+          {
+            "titulo": "Mentoras",
+            "descripcion": "Recibe guía de profesionales voluntarias."
+          },
+          {
+            "titulo": "Currículo gratuito",
+            "descripcion": "Aprende con materiales paso a paso, aunque nunca hayas programado."
+          },
+          {
+            "titulo": "Impacto real",
+            "descripcion": "Crea una solución para un problema que te importa."
+          }
+        ],
+        "requisitos": [
+          "Tener entre 8 y 18 años, según la división en la que participes.",
+          "Formar un equipo de hasta cinco integrantes.",
+          "Registrarte en la temporada vigente desde el sitio oficial."
+        ]
+      }
+    },
+    {
+      "id": "elements-of-ai",
+      "titulo": "Elements of AI",
+      "categoria": "Cursos",
+      "organizacion": "Universidad de Helsinki y MinnaLearn",
+      "area": "Tecnología",
+      "descripcion": "Acércate a conceptos básicos de IA mediante un curso introductorio gratuito.",
+      "publico": "Cualquier persona curiosa por la inteligencia artificial",
+      "modalidad": "Online",
+      "ubicacion": "",
+      "fechaInicio": "",
+      "fechaLimite": "",
+      "permanente": true,
+      "enlace": "https://www.elementsofai.com/es/",
+      "icono": "imagenes/icons/curso.svg",
+      "estado": "publicada",
+      "nivel": "Básico",
+      "duracion": "Unas 30 horas a tu ritmo",
+      "costo": "Gratuito",
+      "certificacion": "Certificado gratuito al completar el curso.",
+      "banner": "",
+      "detalle": {
+        "descripcion": "Elements of AI es un curso en línea creado por la Universidad de Helsinki y MinnaLearn para que cualquier persona entienda qué es la inteligencia artificial, qué puede y qué no puede hacer, y cómo influye en nuestra vida. No necesitas saber programar ni tener conocimientos avanzados de matemáticas, y está disponible en español.",
+        "beneficios": [
+          {
+            "titulo": "Sin requisitos previos",
+            "descripcion": "Explica la IA con ejemplos claros y cotidianos."
+          },
+          {
+            "titulo": "En español",
+            "descripcion": "Puedes estudiar todo el contenido en tu idioma."
+          },
+          {
+            "titulo": "Certificado gratuito",
+            "descripcion": "Obtén un certificado al terminar los ejercicios."
+          }
+        ],
+        "requisitos": [
+          "Contar con un dispositivo con acceso a internet.",
+          "Crear una cuenta gratuita en el sitio del curso."
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carreras</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/carreras.css">
+</head>
+
+<body>
+    <!-- Encabezado con logo, menú de navegación y botón al test -->
+    <header class="encabezado">
+        <a href="index.html">
+            <img class="encabezado-logo" src="imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+        </a>
+        <nav class="encabezado-menu" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="carreras.html" aria-current="page">Carreras</a>
+            <a href="historias.html">Historias</a>
+            <a href="explora-comienza.html">Explora y comienza</a>
+        </nav>
+        <div class="encabezado-acciones">
+            <a class="encabezado-admin" href="admin/login.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                Administrar
+            </a>
+            <a class="encabezado-boton" href="descubre-tu-camino.html">Descubre tu camino</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero con el banner principal de la sección-->
+        <section class="hero">
+            <div class="hero-texto">
+                <p class="etiqueta">CARRERAS</p>
+                <h1>Encuentra la carrera que va con tus intereses</h1>
+                <p>Conoce distintas opciones STEM, qué puedes aprender y cómo podrías aportar al mundo.</p>
+                <a class="boton-principal" href="#lista-carreras">Explorar carreras</a>
+            </div>
+            <img class="hero-imagen" src="imagenes/banners/chicas-abrazadas.svg"
+                alt="Jóvenes compartiendo sus intereses">
+        </section>
+
+        <!-- Lista de carreras -->
+        <section class="seccion" id="lista-carreras">
+            <div class="seccion-titulo">
+                <h2>Explora las carreras STEM</h2>
+                <p>Elige un área para encontrar opciones.</p>
+            </div>
+
+            <div class="filtros" role="group" aria-label="Filtrar por área">
+                <button class="filtro" type="button" data-filtro="" aria-pressed="true">Todas</button>
+                <button class="filtro" type="button" data-filtro="Tecnología" aria-pressed="false">Tecnología</button>
+                <button class="filtro" type="button" data-filtro="Ingeniería" aria-pressed="false">Ingeniería</button>
+                <button class="filtro" type="button" data-filtro="Ciencia" aria-pressed="false">Ciencia</button>
+                <button class="filtro" type="button" data-filtro="Matemáticas" aria-pressed="false">Matemáticas</button>
+            </div>
+
+            <div class="tarjetas" data-listado="carreras" data-campo-filtro="area" aria-live="polite">
+                <p class="mensaje-listado">Cargando carreras…</p>
+            </div>
+        </section>
+
+        <section class="seccion">
+            <div class="invitacion">
+                <div class="invitacion-texto">
+                    <h2>¿No sabes cuál elegir?</h2>
+                    <p>Responde un pequeño test sobre tus intereses y descubre qué área STEM podría gustarte más.</p>
+                    <a class="boton-principal" href="descubre-tu-camino.html">Descubre tu camino</a>
+                </div>
+                <img class="invitacion-imagen" src="imagenes/banners/donde-empezar.svg"
+                    alt="Joven pensando en su futuro">
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <img src="imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <p>Una plataforma para adolescentes y jóvenes que quieren explorar, aprender e inspirarse en STEM.</p>
+            </div>
+            <nav class="pie-enlaces">
+                <h3>Secciones</h3>
+                <a href="index.html">Inicio</a>
+                <a href="carreras.html">Carreras</a>
+                <a href="historias.html">Historias</a>
+                <a href="explora-comienza.html">Explora y comienza</a>
+                <a href="descubre-tu-camino.html">Descubre tu camino</a>
+            </nav>
+            <div class="pie-redes">
+                <h3>Síguenos</h3>
+                <div class="redes-iconos">
+                    <a href="#"><img src="imagenes/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="imagenes/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="imagenes/icons/tiktok.svg" alt="TikTok"></a>
+                    <a href="#"><img src="imagenes/icons/x.svg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-derechos">Copyright © 2026 Tu Lugar en STEM. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/comun.js"></script>
+    <script src="js/listados.js"></script>
+</body>
+
+</html>

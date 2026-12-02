@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Resumen · Administración · Tu Lugar en STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../styles/admin.css">
+</head>
+
+<body data-pagina="resumen">
+    <a class="saltar-contenido" href="#contenido">Saltar al contenido</a>
+
+    <div class="admin">
+        <!-- Barra lateral de navegación del panel -->
+        <aside class="barra-lateral">
+            <a class="barra-marca" href="index.html">
+                <img src="../imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <span>Administración</span>
+            </a>
+
+            <nav class="menu-admin" aria-label="Secciones del panel">
+                <a href="index.html" aria-current="page">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg>
+                    Resumen
+                </a>
+                <p class="menu-grupo">Contenido</p>
+                <a href="carreras.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5"/><path d="M22 9v6"/></svg>
+                    Carreras
+                    <span class="menu-contador" data-contador="carreras"></span>
+                </a>
+                <a href="historias.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>
+                    Historias
+                    <span class="menu-contador" data-contador="historias"></span>
+                </a>
+                <a href="oportunidades.html">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></svg>
+                    Oportunidades
+                    <span class="menu-contador" data-contador="oportunidades"></span>
+                </a>
+            </nav>
+
+            <div class="barra-pie">
+                <a class="enlace-sitio" href="../index.html" target="_blank" rel="noopener">
+                    <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 4h6v6"/><path d="M20 4l-9 9"/><path d="M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>
+                    <span>Ver sitio público</span>
+                </a>
+                <div class="usuaria">
+                    <span class="usuaria-avatar" aria-hidden="true" data-usuaria-iniciales>EE</span>
+                    <div class="usuaria-datos">
+                        <strong data-usuaria-nombre>Equipo editorial</strong>
+                        <span>Administradora</span>
+                    </div>
+                    <button class="boton-salir" type="button" data-cerrar-sesion title="Cerrar sesión" aria-label="Cerrar sesión">
+                        <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"/><path d="M16 17l5-5-5-5"/><path d="M21 12H9"/></svg>
+                    </button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="contenido-admin" id="contenido">
+            <!-- Bienvenida -->
+            <section class="bienvenida">
+                <div>
+                    <p class="etiqueta">PANEL DE ADMINISTRACIÓN</p>
+                    <h1>¡Hola, equipo!</h1>
+                    <p>Desde aquí puedes mantener al día las carreras, las historias de referentes y las oportunidades
+                        que ayudan a más chicas a encontrar su lugar en STEM.</p>
+                </div>
+                <img src="../imagenes/banners/chicas-equipo.svg" alt="">
+            </section>
+
+            <!-- Números generales -->
+            <section aria-labelledby="titulo-estadisticas">
+                <h2 class="solo-lector" id="titulo-estadisticas">Contenido publicado</h2>
+                <div class="estadisticas">
+                    <a class="estadistica" href="carreras.html">
+                        <img src="../imagenes/icons/birrete.svg" alt="">
+                        <span class="estadistica-numero" data-estadistica="carreras">–</span>
+                        <span class="estadistica-nombre">Carreras</span>
+                        <span class="estadistica-detalle" data-estadistica-detalle="carreras"></span>
+                    </a>
+                    <a class="estadistica" href="historias.html">
+                        <img src="../imagenes/icons/librp.svg" alt="">
+                        <span class="estadistica-numero" data-estadistica="historias">–</span>
+                        <span class="estadistica-nombre">Historias</span>
+                        <span class="estadistica-detalle" data-estadistica-detalle="historias"></span>
+                    </a>
+                    <a class="estadistica" href="oportunidades.html">
+                        <img src="../imagenes/icons/trofeo.svg" alt="">
+                        <span class="estadistica-numero" data-estadistica="oportunidades">–</span>
+                        <span class="estadistica-nombre">Oportunidades</span>
+                        <span class="estadistica-detalle" data-estadistica-detalle="oportunidades"></span>
+                    </a>
+                    <a class="estadistica" href="#pendientes">
+                        <img src="../imagenes/icons/reloj.svg" alt="">
+                        <span class="estadistica-numero" data-estadistica="pendientes">–</span>
+                        <span class="estadistica-nombre">Por completar</span>
+                        <span class="estadistica-detalle" data-estadistica-detalle="pendientes"></span>
+                    </a>
+                </div>
+            </section>
+
+            <div class="resumen-columnas">
+                <!-- Contenido que necesita atención -->
+                <section class="panel" id="pendientes" aria-labelledby="titulo-pendientes">
+                    <div class="panel-cabecera">
+                        <div>
+                            <h2 id="titulo-pendientes">Necesita tu atención</h2>
+                            <p>Completa estos datos para que aparezcan en el sitio.</p>
+                        </div>
+                    </div>
+                    <ul class="pendientes" data-pendientes>
+                        <li><span class="pendiente-texto"><span>Cargando…</span></span></li>
+                    </ul>
+                </section>
+
+                <!-- Accesos rápidos -->
+                <section class="panel" aria-labelledby="titulo-accesos">
+                    <div class="panel-cabecera">
+                        <h2 id="titulo-accesos">Agregar contenido</h2>
+                    </div>
+                    <div class="accesos">
+                        <a class="acceso" href="carrera-form.html">
+                            <img src="../imagenes/icons/birrete.svg" alt="">
+                            <div>
+                                <strong>Nueva carrera</strong>
+                                <span>Suma una nueva opción STEM para explorar</span>
+                            </div>
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        </a>
+                        <a class="acceso" href="historia-form.html">
+                            <img src="../imagenes/icons/librp.svg" alt="">
+                            <div>
+                                <strong>Nueva historia</strong>
+                                <span>Presenta a una referente histórica o actual</span>
+                            </div>
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        </a>
+                        <a class="acceso" href="oportunidad-form.html">
+                            <img src="../imagenes/icons/trofeo.svg" alt="">
+                            <div>
+                                <strong>Nueva oportunidad</strong>
+                                <span>Beca, curso, concurso, evento o comunidad</span>
+                            </div>
+                            <svg class="icono" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        </a>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+    <div class="aviso" role="status" aria-live="polite" hidden></div>
+
+    <script src="../js/comun.js"></script>
+    <script src="js/panel.js"></script>
+    <script src="js/resumen.js"></script>
+</body>
+
+</html>

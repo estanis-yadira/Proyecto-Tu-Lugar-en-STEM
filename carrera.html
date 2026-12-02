@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrera | Tu Lugar en STEM</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/carrera.css">
+</head>
+
+<body data-detalle-tipo="carrera">
+    <!-- Encabezado con logo, menú de navegación y botón al test -->
+    <header class="encabezado">
+        <a href="index.html">
+            <img class="encabezado-logo" src="imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+        </a>
+        <nav class="encabezado-menu" aria-label="Navegación principal">
+            <a href="index.html">Inicio</a>
+            <a href="carreras.html" aria-current="page">Carreras</a>
+            <a href="historias.html">Historias</a>
+            <a href="explora-comienza.html">Explora y comienza</a>
+        </nav>
+        <div class="encabezado-acciones">
+            <a class="encabezado-admin" href="admin/login.html">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                Administrar
+            </a>
+            <a class="encabezado-boton" href="descubre-tu-camino.html">Descubre tu camino</a>
+        </div>
+    </header>
+
+    <main>
+        <a class="enlace-volver" href="carreras.html">← Volver a Carreras</a>
+
+        <p class="mensaje-detalle" data-mensaje aria-live="polite">Cargando la carrera…</p>
+
+        <div data-detalle hidden>
+            <!-- Hero -->
+            <section class="hero">
+                <div class="hero-texto">
+                    <p class="etiqueta" data-campo="area"></p>
+                    <h1 data-campo="nombre"></h1>
+                    <p data-campo="resumen"></p>
+                    <div class="hero-botones">
+                        <a class="boton-principal" href="#que-es">Conoce la carrera</a>
+                        <a class="boton-secundario" href="descubre-tu-camino.html">Descubre si es para ti</a>
+                    </div>
+                </div>
+                <img class="hero-imagen" data-imagen="hero" alt="">
+            </section>
+
+            <!-- Índice de la página -->
+            <nav class="indice" aria-label="Contenido de la página">
+                <a href="#que-es">¿Qué es?</a>
+                <a href="#habilidades">Habilidades</a>
+                <a href="#que-hace">¿Qué hace?</a>
+                <a href="#donde-trabaja">Campo laboral</a>
+            </nav>
+
+            <section class="contenido contenido-dividido" id="que-es">
+                <div>
+                    <p class="etiqueta">Conoce más</p>
+                    <h2 data-campo="tituloQueEs"></h2>
+                    <p data-campo="queEs"></p>
+                </div>
+                <img class="contenido-imagen" data-imagen="queEs" alt="">
+            </section>
+
+            <section class="seccion seccion-lila" id="habilidades">
+                <div class="seccion-titulo">
+                    <h2>Habilidades que puedes desarrollar</h2>
+                    <p>No necesitas saberlo todo desde el inicio: estas capacidades se construyen con práctica.</p>
+                </div>
+                <div class="tarjetas" data-lista="habilidades"></div>
+            </section>
+
+            <section class="seccion" id="que-hace">
+                <div class="seccion-titulo">
+                    <h2 data-campo="tituloQueHace"></h2>
+                    <p>Puede participar en distintas etapas de su trabajo, como estas.</p>
+                </div>
+                <div class="tarjetas" data-lista="queHace"></div>
+            </section>
+
+            <section class="seccion" id="donde-trabaja">
+                <div class="seccion-titulo">
+                    <h2>¿Dónde puede trabajar?</h2>
+                    <p>Estos son algunos de los sectores donde puede desarrollarse.</p>
+                </div>
+                <div class="tarjetas" data-lista="campoLaboral"></div>
+            </section>
+        </div>
+
+        <section class="seccion">
+            <div class="invitacion">
+                <div class="invitacion-texto">
+                    <h2>¿Te gustaría explorar más opciones?</h2>
+                    <p>Conoce otras carreras y encuentra una que conecte con tus intereses.</p>
+                    <a class="boton-principal" href="carreras.html">Volver a carreras</a>
+                </div>
+                <img class="invitacion-imagen" src="imagenes/banners/chicas-equipo.svg" alt="Jóvenes trabajando juntas">
+            </div>
+        </section>
+    </main>
+
+    <!-- Pie de página -->
+    <footer class="pie">
+        <div class="pie-contenido">
+            <div class="pie-marca">
+                <img src="imagenes/logo/icon-logo.svg" alt="Tu Lugar en STEM">
+                <p>Una plataforma para adolescentes y jóvenes que quieren explorar, aprender e inspirarse en STEM.</p>
+            </div>
+            <nav class="pie-enlaces">
+                <h3>Secciones</h3>
+                <a href="index.html">Inicio</a>
+                <a href="carreras.html">Carreras</a>
+                <a href="historias.html">Historias</a>
+                <a href="explora-comienza.html">Explora y comienza</a>
+                <a href="descubre-tu-camino.html">Descubre tu camino</a>
+            </nav>
+            <div class="pie-redes">
+                <h3>Síguenos</h3>
+                <div class="redes-iconos">
+                    <a href="#"><img src="imagenes/icons/instagram.svg" alt="Instagram"></a>
+                    <a href="#"><img src="imagenes/icons/facebook.svg" alt="Facebook"></a>
+                    <a href="#"><img src="imagenes/icons/tiktok.svg" alt="TikTok"></a>
+                    <a href="#"><img src="imagenes/icons/x.svg" alt="X"></a>
+                </div>
+            </div>
+        </div>
+        <p class="pie-derechos">Copyright © 2026 Tu Lugar en STEM. Todos los derechos reservados.</p>
+    </footer>
+    <script src="js/comun.js"></script>
+    <script src="js/detalle.js"></script>
+</body>
+
+</html>
